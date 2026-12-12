@@ -1,0 +1,653 @@
+{"mmsi":"205002000","name":"VB SHARK","lat":51.295892,"lon":4.292958,"sog":10.8,"cog":268.4,"hdg":265,"seen":1796703307,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205002000","name":"VB SHARK","lat":51.296182,"lon":4.287858,"sog":0,"cog":286,"hdg":292,"seen":1796703627,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205002000","name":"VB SHARK","lat":51.296187,"lon":4.287862,"sog":0,"cog":25,"hdg":293,"seen":1796704326,"type":52,"dest":"","len":32,"beam":12}
+{"mmsi":"205020000","name":"ALBATROS","lat":51.249143,"lon":4.308422,"sog":0,"cog":0,"hdg":511,"seen":1796703811,"type":33,"dest":"WALSOORDEN","len":22,"beam":5}
+{"mmsi":"205020000","name":"ALBATROS","lat":51.249163,"lon":4.308373,"sog":0,"cog":0,"hdg":511,"seen":1796703211,"type":33,"dest":"WALSOORDEN","len":22,"beam":5}
+{"mmsi":"205020000","name":"ALBATROS","lat":51.249175,"lon":4.308373,"sog":0,"cog":0,"hdg":511,"seen":1796704111,"type":33,"dest":"WALSOORDEN","len":22,"beam":5}
+{"mmsi":"205043700","name":"MRB34","lat":51.22372,"lon":4.39201,"sog":0,"cog":0,"hdg":511,"seen":1796703410,"type":0,"dest":"ANTWERPEN","len":16,"beam":5}
+{"mmsi":"205043700","name":"MRB34","lat":51.223732,"lon":4.392015,"sog":0,"cog":222.3,"hdg":511,"seen":1796703720,"type":0,"dest":"ANTWERPEN","len":16,"beam":5}
+{"mmsi":"205043700","name":"MRB34","lat":51.223738,"lon":4.392017,"sog":0,"cog":0,"hdg":511,"seen":1796704341,"type":0,"dest":"ANTWERPEN","len":16,"beam":5}
+{"mmsi":"205043700","name":"MRB34","lat":51.223742,"lon":4.392025,"sog":0,"cog":0,"hdg":511,"seen":1796703960,"type":0,"dest":"ANTWERPEN","len":16,"beam":5}
+{"mmsi":"205061000","name":"PROGRESS","lat":51.251035,"lon":4.358335,"sog":0,"cog":360,"hdg":511,"seen":1796703970,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205099000","name":"PIETER COECKE","lat":51.294218,"lon":4.309628,"sog":9.5,"cog":299,"hdg":293,"seen":1796703197,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205099000","name":"PIETER COECKE","lat":51.300478,"lon":4.286913,"sog":5.6,"cog":309.6,"hdg":324,"seen":1796703618,"type":33,"dest":"BEANT","len":32,"beam":12}
+{"mmsi":"205099000","name":"PIETER COECKE","lat":51.301942,"lon":4.286697,"sog":0,"cog":137.5,"hdg":125,"seen":1796703987,"type":33,"dest":"BEANT","len":32,"beam":12}
+{"mmsi":"205147000","name":"HYDROTUG 1","lat":51.311408,"lon":4.321413,"sog":0,"cog":341.4,"hdg":332,"seen":1796703373,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205202690","name":"GERONIMUS","lat":51.245988,"lon":4.382542,"sog":0,"cog":360,"hdg":511,"seen":1796703990,"type":79,"dest":"","len":73,"beam":10}
+{"mmsi":"205202690","name":"GERONIMUS","lat":51.24599,"lon":4.38254,"sog":0,"cog":360,"hdg":511,"seen":1796703191,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205202690","name":"GERONIMUS","lat":51.24599,"lon":4.382542,"sog":0,"cog":360,"hdg":511,"seen":1796703671,"type":79,"dest":"","len":73,"beam":10}
+{"mmsi":"205206190","name":"DABRICY","lat":51.242827,"lon":4.417155,"sog":0,"cog":246.4,"hdg":511,"seen":1796703981,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205206190","name":"DABRICY","lat":51.242832,"lon":4.417137,"sog":0,"cog":241.4,"hdg":511,"seen":1796704343,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205206490","name":"TUNICA","lat":51.125855,"lon":4.283865,"sog":0,"cog":5.7,"hdg":511,"seen":1796703515,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205218590","name":"DW ANTWERPEN","lat":51.236202,"lon":4.419552,"sog":0,"cog":360,"hdg":511,"seen":1796703944,"type":89,"dest":"ANTWERPEN  ASIADOK","len":28,"beam":6}
+{"mmsi":"205218590","name":"DW ANTWERPEN","lat":51.236203,"lon":4.419532,"sog":0,"cog":360,"hdg":511,"seen":1796704375,"type":89,"dest":"ANTWERPEN  ASIADOK","len":28,"beam":6}
+{"mmsi":"205219530","name":"OSSA","lat":51.23316,"lon":4.415048,"sog":0,"cog":360,"hdg":511,"seen":1796703262,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205226470","name":null,"lat":50.887418,"lon":4.70443,"sog":0,"cog":360,"hdg":511,"seen":1796703878,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205226470","name":null,"lat":50.887427,"lon":4.70444,"sog":0,"cog":360,"hdg":511,"seen":1796703638,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205226470","name":null,"lat":50.887438,"lon":4.704443,"sog":0,"cog":360,"hdg":511,"seen":1796704358,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205227370","name":null,"lat":51.234137,"lon":4.415348,"sog":0,"cog":360,"hdg":511,"seen":1796703814,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205228890","name":"RONA","lat":51.232387,"lon":4.52269,"sog":0,"cog":360,"hdg":511,"seen":1796703554,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205233200","name":null,"lat":51.234137,"lon":4.414775,"sog":0,"cog":166.4,"hdg":511,"seen":1796703579,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205233390","name":"VITADOR","lat":51.25234,"lon":4.401295,"sog":0,"cog":239.4,"hdg":511,"seen":1796704018,"type":79,"dest":"ANTWERPEN","len":86,"beam":10}
+{"mmsi":"205234000","name":"VB HAWK","lat":51.296205,"lon":4.288563,"sog":0,"cog":183.1,"hdg":112,"seen":1796703487,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205236090","name":"MS ELLIE","lat":51.236305,"lon":4.41053,"sog":0,"cog":360,"hdg":511,"seen":1796703561,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205240890","name":"SMARAGD","lat":51.262905,"lon":4.352983,"sog":0,"cog":360,"hdg":317,"seen":1796703455,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205246870","name":null,"lat":51.22868,"lon":4.409087,"sog":0,"cog":360,"hdg":511,"seen":1796703711,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205246890","name":"WILLEM","lat":51.047517,"lon":4.361995,"sog":0.2,"cog":164.2,"hdg":511,"seen":1796703873,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205246890","name":"WILLEM","lat":51.047613,"lon":4.362032,"sog":0.6,"cog":301.6,"hdg":511,"seen":1796703573,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205249490","name":"ANTIGOON","lat":51.255632,"lon":4.378962,"sog":0,"cog":0,"hdg":511,"seen":1796703909,"type":80,"dest":"AALST","len":48,"beam":5}
+{"mmsi":"205249490","name":"ANTIGOON","lat":51.255632,"lon":4.379013,"sog":0,"cog":0,"hdg":511,"seen":1796703180,"type":80,"dest":"AALST","len":48,"beam":5}
+{"mmsi":"205249490","name":"ANTIGOON","lat":51.25564,"lon":4.37902,"sog":0,"cog":0,"hdg":511,"seen":1796703490,"type":80,"dest":"AALST","len":48,"beam":5}
+{"mmsi":"205252290","name":"DW 3","lat":51.26245,"lon":4.270508,"sog":0,"cog":360,"hdg":511,"seen":1796703715,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205252290","name":"DW 3","lat":51.262453,"lon":4.27051,"sog":0,"cog":360,"hdg":511,"seen":1796703856,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205252290","name":"DW 3","lat":51.262453,"lon":4.270517,"sog":0,"cog":360,"hdg":511,"seen":1796703195,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205253690","name":"CASA BLANCA","lat":51.299743,"lon":4.265297,"sog":0,"cog":360,"hdg":511,"seen":1796704354,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205254970","name":"MIA","lat":51.076252,"lon":4.366558,"sog":0.1,"cog":360,"hdg":511,"seen":1796704028,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205256110","name":null,"lat":51.23453,"lon":4.415678,"sog":0,"cog":357.1,"hdg":511,"seen":1796704322,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205256110","name":null,"lat":51.23453,"lon":4.41568,"sog":0,"cog":357.1,"hdg":511,"seen":1796703960,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205256290","name":"KARA","lat":51.246187,"lon":4.36098,"sog":0,"cog":360,"hdg":511,"seen":1796703532,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205256290","name":"KARA","lat":51.246215,"lon":4.360942,"sog":0,"cog":360,"hdg":511,"seen":1796703351,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205262890","name":"ARTHUR","lat":51.236548,"lon":4.411245,"sog":0,"cog":360,"hdg":511,"seen":1796703520,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205262890","name":"ARTHUR","lat":51.236555,"lon":4.411232,"sog":0,"cog":360,"hdg":511,"seen":1796703880,"type":37,"dest":"","len":39,"beam":6}
+{"mmsi":"205266690","name":"VALENCIA","lat":51.07151,"lon":4.365958,"sog":0,"cog":360,"hdg":511,"seen":1796704323,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205270290","name":"POA 1","lat":51.309602,"lon":4.323023,"sog":0,"cog":183,"hdg":334,"seen":1796704072,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205270290","name":"POA 1","lat":51.309605,"lon":4.323027,"sog":0,"cog":183,"hdg":333,"seen":1796703713,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205274590","name":"VELASSARU","lat":51.243252,"lon":4.415957,"sog":0,"cog":360,"hdg":511,"seen":1796703232,"type":79,"dest":"MOERBEKE","len":84,"beam":11}
+{"mmsi":"205278390","name":"TRIPOLI","lat":51.297585,"lon":4.270367,"sog":0,"cog":97.3,"hdg":30,"seen":1796703710,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205278390","name":"TRIPOLI","lat":51.2991,"lon":4.271683,"sog":4.3,"cog":18.7,"hdg":23,"seen":1796704053,"type":79,"dest":"ANTWERPEN","len":135,"beam":18}
+{"mmsi":"205280000","name":"TUG 55","lat":51.310683,"lon":4.322053,"sog":0,"cog":323.1,"hdg":511,"seen":1796703461,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205280100","name":null,"lat":51.233367,"lon":4.41479,"sog":0,"cog":360,"hdg":511,"seen":1796703654,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205280100","name":null,"lat":51.233387,"lon":4.414795,"sog":0,"cog":360,"hdg":511,"seen":1796703295,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205280590","name":"OCTOPUS","lat":51.267622,"lon":4.262385,"sog":0,"cog":360,"hdg":511,"seen":1796703233,"type":33,"dest":"","len":30,"beam":16}
+{"mmsi":"205280590","name":"OCTOPUS","lat":51.267623,"lon":4.262373,"sog":0,"cog":360,"hdg":511,"seen":1796703595,"type":33,"dest":"","len":30,"beam":16}
+{"mmsi":"205285000","name":"TUG 53","lat":51.310665,"lon":4.321882,"sog":0,"cog":82.9,"hdg":335,"seen":1796703803,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205287090","name":"TIVANO","lat":51.233777,"lon":4.517522,"sog":0,"cog":223,"hdg":511,"seen":1796703822,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205293090","name":null,"lat":51.251852,"lon":4.35811,"sog":0.1,"cog":360,"hdg":511,"seen":1796703330,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205300190","name":"PRO VERITATE","lat":51.240947,"lon":4.484697,"sog":0,"cog":238.6,"hdg":511,"seen":1796703849,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205300270","name":null,"lat":51.232703,"lon":4.39526,"sog":0,"cog":360,"hdg":511,"seen":1796703681,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205305890","name":"FLANDRIA24","lat":51.236458,"lon":4.418143,"sog":0,"cog":261.4,"hdg":511,"seen":1796703332,"type":60,"dest":"KAAI 31","len":45,"beam":8}
+{"mmsi":"205305890","name":"FLANDRIA24","lat":51.236467,"lon":4.418148,"sog":0,"cog":226.7,"hdg":511,"seen":1796703872,"type":60,"dest":"KAAI 31","len":45,"beam":8}
+{"mmsi":"205314000","name":"TUG 57","lat":51.309932,"lon":4.322695,"sog":0,"cog":232.1,"hdg":335,"seen":1796703601,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205314890","name":"FREBEL","lat":51.20274,"lon":4.353873,"sog":0,"cog":360,"hdg":511,"seen":1796704025,"type":79,"dest":"BURCHT","len":59,"beam":11}
+{"mmsi":"205317690","name":"DW2","lat":51.236247,"lon":4.419445,"sog":0.1,"cog":360,"hdg":511,"seen":1796703662,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205317690","name":"DW2","lat":51.23625,"lon":4.419457,"sog":0,"cog":360,"hdg":511,"seen":1796703181,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205317690","name":"DW2","lat":51.23625,"lon":4.419462,"sog":0,"cog":360,"hdg":511,"seen":1796703842,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205319790","name":"ARION","lat":51.313022,"lon":4.276505,"sog":0,"cog":303.7,"hdg":175,"seen":1796703849,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205329000","name":"TUG 54","lat":51.310417,"lon":4.322315,"sog":0,"cog":172.3,"hdg":335,"seen":1796703994,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205336190","name":"COLIMETALS","lat":51.233345,"lon":4.519382,"sog":0,"cog":256.3,"hdg":511,"seen":1796703245,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205342890","name":"BLAUWE REIGER","lat":51.05172,"lon":4.363182,"sog":0,"cog":0,"hdg":511,"seen":1796704281,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205345490","name":"HEEN EN WEER 2","lat":51.119065,"lon":4.310613,"sog":0,"cog":360,"hdg":511,"seen":1796703719,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205345490","name":"HEEN EN WEER 2","lat":51.119065,"lon":4.310615,"sog":0,"cog":360,"hdg":511,"seen":1796703971,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205351190","name":"TUG 10","lat":51.311933,"lon":4.321045,"sog":0,"cog":180,"hdg":336,"seen":1796703264,"type":52,"dest":"TRACTOR TUG 50TON","len":30,"beam":11}
+{"mmsi":"205351190","name":"TUG 10","lat":51.311937,"lon":4.32104,"sog":0,"cog":186,"hdg":333,"seen":1796704364,"type":52,"dest":"TRACTOR TUG 50TON","len":30,"beam":11}
+{"mmsi":"205351290","name":"TUG 11","lat":51.31189,"lon":4.320895,"sog":0,"cog":186,"hdg":333,"seen":1796703390,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205354490","name":"MRB36 NELE","lat":51.22353,"lon":4.391933,"sog":0,"cog":360,"hdg":511,"seen":1796704257,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205354670","name":"MISTRAL","lat":51.232838,"lon":4.415128,"sog":0,"cog":13.2,"hdg":511,"seen":1796703467,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205354670","name":"MISTRAL","lat":51.232863,"lon":4.415125,"sog":0,"cog":13.2,"hdg":511,"seen":1796704349,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205356690","name":"MAC 11","lat":51.253385,"lon":4.37865,"sog":0,"cog":0,"hdg":511,"seen":1796703343,"type":99,"dest":"ANTWERPEN","len":86,"beam":9}
+{"mmsi":"205356690","name":"MAC 11","lat":51.253385,"lon":4.37865,"sog":0,"cog":0,"hdg":511,"seen":1796703653,"type":99,"dest":"ANTWERPEN","len":86,"beam":9}
+{"mmsi":"205356690","name":"MAC 11","lat":51.253385,"lon":4.37865,"sog":0,"cog":0,"hdg":511,"seen":1796704072,"type":99,"dest":"ANTWERPEN","len":86,"beam":9}
+{"mmsi":"205360190","name":"TUG 21","lat":51.260422,"lon":4.337673,"sog":0,"cog":252.2,"hdg":313,"seen":1796703168,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205360190","name":"TUG 21","lat":51.262752,"lon":4.333853,"sog":7.7,"cog":329.9,"hdg":338,"seen":1796703548,"type":99,"dest":"ANTWERP","len":31,"beam":12}
+{"mmsi":"205360190","name":"TUG 21","lat":51.271748,"lon":4.339645,"sog":8.6,"cog":34.1,"hdg":43,"seen":1796703818,"type":99,"dest":"ANTWERP","len":31,"beam":12}
+{"mmsi":"205360190","name":"TUG 21","lat":51.287428,"lon":4.3395,"sog":8.6,"cog":326.1,"hdg":332,"seen":1796704258,"type":99,"dest":"ANTWERP","len":31,"beam":12}
+{"mmsi":"205362800","name":null,"lat":51.238398,"lon":4.406048,"sog":0,"cog":360,"hdg":511,"seen":1796703255,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205366190","name":"EVANTIA","lat":51.298378,"lon":4.270405,"sog":0.3,"cog":244,"hdg":511,"seen":1796703212,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205366190","name":"EVANTIA","lat":51.298403,"lon":4.270418,"sog":0.3,"cog":290.7,"hdg":511,"seen":1796703622,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205366190","name":"EVANTIA","lat":51.298448,"lon":4.270463,"sog":0.2,"cog":289.8,"hdg":511,"seen":1796703931,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205367990","name":"PAGADDER","lat":51.255648,"lon":4.378412,"sog":0,"cog":360,"hdg":511,"seen":1796704349,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205367990","name":"PAGADDER","lat":51.255648,"lon":4.37842,"sog":0,"cog":360,"hdg":511,"seen":1796703461,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205377790","name":"ASSI","lat":51.267847,"lon":4.261408,"sog":0,"cog":360,"hdg":511,"seen":1796703794,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205377790","name":"ASSI","lat":51.267847,"lon":4.261437,"sog":0,"cog":360,"hdg":511,"seen":1796703612,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205381690","name":null,"lat":51.235218,"lon":4.397053,"sog":6.2,"cog":145.3,"hdg":511,"seen":1796704043,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205381690","name":null,"lat":51.237968,"lon":4.382455,"sog":6.2,"cog":100.6,"hdg":511,"seen":1796703714,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205382770","name":null,"lat":51.228615,"lon":4.40836,"sog":0,"cog":360,"hdg":511,"seen":1796703717,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205388290","name":"AD FUNDUM","lat":51.29912,"lon":4.26899,"sog":7.6,"cog":39.4,"hdg":511,"seen":1796703388,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205388290","name":"AD FUNDUM","lat":51.308545,"lon":4.273852,"sog":8.6,"cog":349.2,"hdg":511,"seen":1796703688,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205388290","name":"AD FUNDUM","lat":51.318012,"lon":4.273795,"sog":8.6,"cog":9.8,"hdg":511,"seen":1796703927,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205391690","name":"SPLENDOR","lat":51.261703,"lon":4.39718,"sog":0,"cog":348.5,"hdg":511,"seen":1796703406,"type":79,"dest":"VLETWERK ANTWERPEN","len":110,"beam":23}
+{"mmsi":"205391690","name":"SPLENDOR","lat":51.261703,"lon":4.39718,"sog":0,"cog":348.5,"hdg":511,"seen":1796703956,"type":79,"dest":"VLETWERK ANTWERPEN","len":110,"beam":23}
+{"mmsi":"205393000","name":"PALLIETER","lat":51.253753,"lon":4.412235,"sog":0,"cog":157.8,"hdg":90,"seen":1796704278,"type":79,"dest":"BE ANR","len":98,"beam":22}
+{"mmsi":"205393000","name":"PALLIETER","lat":51.253757,"lon":4.412228,"sog":0,"cog":91.8,"hdg":90,"seen":1796703197,"type":79,"dest":"BE ANR","len":98,"beam":22}
+{"mmsi":"205393000","name":"PALLIETER","lat":51.253757,"lon":4.412233,"sog":0,"cog":171.6,"hdg":90,"seen":1796703558,"type":79,"dest":"BE ANR","len":98,"beam":22}
+{"mmsi":"205394690","name":"AMRITAM 3","lat":51.082357,"lon":4.366297,"sog":0,"cog":360,"hdg":511,"seen":1796703354,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205394690","name":"AMRITAM 3","lat":51.082357,"lon":4.366302,"sog":0,"cog":360,"hdg":511,"seen":1796703954,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205394690","name":"AMRITAM 3","lat":51.082362,"lon":4.366323,"sog":0,"cog":360,"hdg":511,"seen":1796704094,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205402090","name":"ANTIGOON","lat":51.259195,"lon":4.368238,"sog":0,"cog":360,"hdg":511,"seen":1796704016,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205402090","name":"ANTIGOON","lat":51.259222,"lon":4.36825,"sog":0,"cog":360,"hdg":511,"seen":1796703316,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205403690","name":"WATERTRUCK XI","lat":50.937538,"lon":4.66899,"sog":0,"cog":360,"hdg":511,"seen":1796703864,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205403690","name":"WATERTRUCK XI","lat":50.937548,"lon":4.668977,"sog":0,"cog":360,"hdg":511,"seen":1796703614,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205403690","name":"WATERTRUCK XI","lat":50.937552,"lon":4.668997,"sog":0,"cog":360,"hdg":511,"seen":1796703144,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205403690","name":"WATERTRUCK XI","lat":50.937567,"lon":4.668958,"sog":0,"cog":360,"hdg":511,"seen":1796704325,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205414070","name":null,"lat":51.232255,"lon":4.394795,"sog":0.4,"cog":360,"hdg":511,"seen":1796704355,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205422610","name":null,"lat":51.234905,"lon":4.414853,"sog":0,"cog":0,"hdg":511,"seen":1796703941,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205424190","name":"OSTIA","lat":51.242508,"lon":4.417835,"sog":0,"cog":360,"hdg":511,"seen":1796703505,"type":79,"dest":"ANTWERPEN  KESSELSE","len":110,"beam":11}
+{"mmsi":"205427190","name":"DW 1","lat":51.236272,"lon":4.419387,"sog":0,"cog":0,"hdg":511,"seen":1796703507,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205427190","name":"DW 1","lat":51.236273,"lon":4.41938,"sog":0,"cog":217.4,"hdg":511,"seen":1796704327,"type":79,"dest":"00","len":25,"beam":6}
+{"mmsi":"205428390","name":"OP STROOM","lat":51.223453,"lon":4.396383,"sog":0.7,"cog":233.8,"hdg":217,"seen":1796703388,"type":69,"dest":"VEERDIENST ST ANNA","len":30,"beam":9}
+{"mmsi":"205428390","name":"OP STROOM","lat":51.224498,"lon":4.392822,"sog":0,"cog":305.5,"hdg":207,"seen":1796703672,"type":69,"dest":"VEERDIENST ST ANNA","len":30,"beam":9}
+{"mmsi":"205428390","name":"OP STROOM","lat":51.224498,"lon":4.39283,"sog":0,"cog":305.5,"hdg":207,"seen":1796704032,"type":69,"dest":"VEERDIENST ST ANNA","len":30,"beam":9}
+{"mmsi":"205429890","name":"FESTINA LENTE","lat":51.235798,"lon":4.4182,"sog":0,"cog":240.5,"hdg":511,"seen":1796704056,"type":79,"dest":"ANTWERPEN","len":42,"beam":9}
+{"mmsi":"205437190","name":"SPN-19","lat":51.255597,"lon":4.398512,"sog":0,"cog":360,"hdg":511,"seen":1796703845,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205437200","name":"DJANGO","lat":51.295905,"lon":4.555102,"sog":0,"cog":0,"hdg":511,"seen":1796704264,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205440090","name":"FLANDRIA 9","lat":51.250927,"lon":4.358672,"sog":0,"cog":360,"hdg":511,"seen":1796703556,"type":0,"dest":"1622","len":30,"beam":6}
+{"mmsi":"205440090","name":"FLANDRIA 9","lat":51.250952,"lon":4.358713,"sog":0,"cog":360,"hdg":511,"seen":1796704276,"type":0,"dest":"1622","len":30,"beam":6}
+{"mmsi":"205444790","name":"PATMAR Z","lat":51.279332,"lon":4.381673,"sog":0,"cog":238.6,"hdg":511,"seen":1796703956,"type":79,"dest":"KALLO","len":50,"beam":6}
+{"mmsi":"205444790","name":"PATMAR Z","lat":51.27934,"lon":4.381652,"sog":0,"cog":268.3,"hdg":511,"seen":1796703195,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205444790","name":"PATMAR Z","lat":51.27934,"lon":4.381665,"sog":0,"cog":267.9,"hdg":511,"seen":1796703645,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205444790","name":"PATMAR Z","lat":51.279343,"lon":4.381665,"sog":0,"cog":227.2,"hdg":511,"seen":1796704335,"type":79,"dest":"KALLO","len":50,"beam":6}
+{"mmsi":"205448890","name":"DEUGNIET","lat":51.237183,"lon":4.419568,"sog":0,"cog":360,"hdg":511,"seen":1796703955,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205448890","name":"DEUGNIET","lat":51.23719,"lon":4.419573,"sog":0,"cog":360,"hdg":511,"seen":1796703595,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205450690","name":"EURONAVI","lat":51.3185,"lon":4.270167,"sog":7.1,"cog":182,"hdg":511,"seen":1796703995,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205451670","name":null,"lat":51.234158,"lon":4.415027,"sog":0,"cog":360,"hdg":511,"seen":1796703412,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205452690","name":"SINJOOR","lat":51.261507,"lon":4.374938,"sog":0,"cog":242.3,"hdg":511,"seen":1796704337,"type":89,"dest":"","len":86,"beam":10}
+{"mmsi":"205452690","name":"SINJOOR","lat":51.261525,"lon":4.374962,"sog":0,"cog":239.5,"hdg":511,"seen":1796703616,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205465690","name":"OLIEVINKER IV","lat":51.255433,"lon":4.412147,"sog":0,"cog":0,"hdg":511,"seen":1796703146,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205472390","name":"MORENA","lat":51.235872,"lon":4.444883,"sog":0,"cog":56.6,"hdg":511,"seen":1796703304,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205472390","name":"MORENA","lat":51.235875,"lon":4.44488,"sog":0,"cog":56.6,"hdg":511,"seen":1796704025,"type":79,"dest":"OPHAALBRUG MERKSEM G","len":77,"beam":9}
+{"mmsi":"205473690","name":"KAYAK 3","lat":51.235638,"lon":4.419555,"sog":0,"cog":360,"hdg":511,"seen":1796703972,"type":0,"dest":"ANTWERPEN","len":62,"beam":9}
+{"mmsi":"205474000","name":"VB AMBER","lat":51.29291,"lon":4.309122,"sog":11.4,"cog":290.2,"hdg":287,"seen":1796703312,"type":52,"dest":"HARBOUR DUTIES","len":26,"beam":12}
+{"mmsi":"205474000","name":"VB AMBER","lat":51.29637,"lon":4.28765,"sog":0,"cog":284.2,"hdg":291,"seen":1796703813,"type":52,"dest":"HARBOUR DUTIES","len":26,"beam":12}
+{"mmsi":"205477690","name":"SPN 21","lat":51.249302,"lon":4.306922,"sog":0,"cog":360,"hdg":511,"seen":1796704020,"type":55,"dest":"ANTWERPEN","len":19,"beam":6}
+{"mmsi":"205477690","name":"SPN 21","lat":51.249308,"lon":4.306933,"sog":0,"cog":360,"hdg":511,"seen":1796703229,"type":55,"dest":"ANTWERPEN","len":19,"beam":6}
+{"mmsi":"205477690","name":"SPN 21","lat":51.249357,"lon":4.306963,"sog":0,"cog":360,"hdg":511,"seen":1796703659,"type":55,"dest":"ANTWERPEN","len":19,"beam":6}
+{"mmsi":"205482390","name":"MAC 6","lat":51.254797,"lon":4.378078,"sog":0,"cog":360,"hdg":511,"seen":1796703367,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205482390","name":"MAC 6","lat":51.254813,"lon":4.378053,"sog":0,"cog":360,"hdg":511,"seen":1796704264,"type":90,"dest":"ANTWERPEN","len":40,"beam":8}
+{"mmsi":"205483000","name":"VB GRIZZLY","lat":51.2963,"lon":4.287267,"sog":0,"cog":220,"hdg":292,"seen":1796703201,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205483000","name":"VB GRIZZLY","lat":51.2963,"lon":4.2873,"sog":0,"cog":178,"hdg":292,"seen":1796703981,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205483000","name":"VB GRIZZLY","lat":51.296317,"lon":4.287283,"sog":0,"cog":336,"hdg":292,"seen":1796703621,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205489110","name":null,"lat":51.234473,"lon":4.414913,"sog":0,"cog":54,"hdg":511,"seen":1796703589,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205489110","name":null,"lat":51.234473,"lon":4.414913,"sog":0,"cog":54,"hdg":511,"seen":1796703950,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205490770","name":null,"lat":51.234058,"lon":4.41455,"sog":0,"cog":360,"hdg":511,"seen":1796703634,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205493300","name":null,"lat":51.23246,"lon":4.414923,"sog":0,"cog":360,"hdg":511,"seen":1796703507,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205493300","name":null,"lat":51.232465,"lon":4.414855,"sog":0,"cog":360,"hdg":511,"seen":1796703327,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205495690","name":"ARTEGA","lat":51.243853,"lon":4.337135,"sog":0,"cog":264.4,"hdg":511,"seen":1796703834,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205497090","name":"DEPENDANT","lat":51.242772,"lon":4.417308,"sog":0,"cog":360,"hdg":511,"seen":1796703298,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205497090","name":"DEPENDANT","lat":51.242802,"lon":4.417347,"sog":0,"cog":360,"hdg":511,"seen":1796703841,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205498890","name":"CIRA1","lat":51.278982,"lon":4.330848,"sog":0,"cog":0,"hdg":511,"seen":1796703806,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205498890","name":"CIRA1","lat":51.279087,"lon":4.331015,"sog":0.1,"cog":219,"hdg":511,"seen":1796703627,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205500990","name":"ZAMBEZI","lat":51.267155,"lon":4.37235,"sog":0,"cog":248.5,"hdg":511,"seen":1796703263,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205501790","name":"TUG 30","lat":51.311682,"lon":4.321297,"sog":0,"cog":28.5,"hdg":333,"seen":1796704300,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205501790","name":"TUG 30","lat":51.311683,"lon":4.321295,"sog":0,"cog":28.5,"hdg":330,"seen":1796703640,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205503690","name":"WOUTER","lat":51.254238,"lon":4.414733,"sog":0,"cog":360,"hdg":511,"seen":1796703373,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205503690","name":"WOUTER","lat":51.254255,"lon":4.414738,"sog":0,"cog":360,"hdg":511,"seen":1796703731,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205506309","name":"TUG 32","lat":51.31285,"lon":4.320265,"sog":0,"cog":360,"hdg":511,"seen":1796704024,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205507990","name":"GAVERLAND","lat":51.267275,"lon":4.263133,"sog":0,"cog":360,"hdg":511,"seen":1796703882,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205507990","name":"GAVERLAND","lat":51.267285,"lon":4.263113,"sog":0,"cog":360,"hdg":511,"seen":1796704239,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205512190","name":"DE KOP","lat":51.315095,"lon":4.318575,"sog":0,"cog":190.6,"hdg":140,"seen":1796703267,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205512190","name":"DE KOP","lat":51.315095,"lon":4.318577,"sog":0,"cog":190.6,"hdg":141,"seen":1796703455,"type":33,"dest":"","len":85,"beam":16}
+{"mmsi":"205512190","name":"DE KOP","lat":51.315098,"lon":4.318575,"sog":0,"cog":190.6,"hdg":140,"seen":1796703984,"type":33,"dest":"","len":85,"beam":16}
+{"mmsi":"205513290","name":"ESCALDA","lat":51.091987,"lon":4.339267,"sog":0,"cog":0,"hdg":306,"seen":1796703948,"type":79,"dest":"PORT DE LA LOUVIRE","len":85,"beam":10}
+{"mmsi":"205513290","name":"ESCALDA","lat":51.092007,"lon":4.339272,"sog":0,"cog":0,"hdg":304,"seen":1796703289,"type":79,"dest":"PORT DE LA LOUVIRE","len":85,"beam":10}
+{"mmsi":"205514990","name":"MAC 4 .","lat":51.254885,"lon":4.377937,"sog":0,"cog":5.1,"hdg":511,"seen":1796703483,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205517990","name":"TRAFUCO 6","lat":51.25563,"lon":4.377785,"sog":0,"cog":360,"hdg":511,"seen":1796703579,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205521890","name":"MANON","lat":51.125572,"lon":4.285872,"sog":0,"cog":360,"hdg":511,"seen":1796703711,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205522670","name":null,"lat":51.230697,"lon":4.393843,"sog":0,"cog":56.5,"hdg":511,"seen":1796703264,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205523890","name":"TRAFUCO 7","lat":51.255623,"lon":4.377065,"sog":0,"cog":0,"hdg":511,"seen":1796703245,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205524090","name":"BARRACUDA","lat":51.23652,"lon":4.41319,"sog":0,"cog":239.4,"hdg":511,"seen":1796703481,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205525170","name":null,"lat":51.23255,"lon":4.3948,"sog":0,"cog":360,"hdg":511,"seen":1796703492,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205525190","name":"PIETER BRUEGEL","lat":51.223597,"lon":4.39228,"sog":0,"cog":0,"hdg":511,"seen":1796704065,"type":0,"dest":"KRUIBEKE","len":29,"beam":9}
+{"mmsi":"205525190","name":"PIETER BRUEGEL","lat":51.223605,"lon":4.39228,"sog":0,"cog":16.9,"hdg":511,"seen":1796703736,"type":0,"dest":"KRUIBEKE","len":29,"beam":9}
+{"mmsi":"205525390","name":"ANTARES","lat":51.261432,"lon":4.378675,"sog":0,"cog":360,"hdg":511,"seen":1796703872,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205529490","name":"ZULU 02","lat":51.077093,"lon":4.361118,"sog":0,"cog":360,"hdg":511,"seen":1796704052,"type":20,"dest":"BEANT00024DOCKX0000","len":5,"beam":1}
+{"mmsi":"205529490","name":"ZULU 02","lat":51.0771,"lon":4.361095,"sog":0,"cog":360,"hdg":511,"seen":1796704331,"type":20,"dest":"BEANT00024DOCKX0000","len":5,"beam":1}
+{"mmsi":"205529490","name":"ZULU 02","lat":51.077118,"lon":4.361107,"sog":0,"cog":360,"hdg":511,"seen":1796703691,"type":20,"dest":"BEANT00024DOCKX0000","len":5,"beam":1}
+{"mmsi":"205529490","name":"ZULU 02","lat":51.077123,"lon":4.361092,"sog":0,"cog":360,"hdg":511,"seen":1796703302,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205529790","name":"PETERPAN","lat":51.25418,"lon":4.41475,"sog":0,"cog":114.9,"hdg":511,"seen":1796703558,"type":99,"dest":"MOORGAT  N140","len":89,"beam":6}
+{"mmsi":"205532500","name":null,"lat":51.234155,"lon":4.414977,"sog":0,"cog":164,"hdg":511,"seen":1796704041,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205532770","name":null,"lat":51.079433,"lon":4.366433,"sog":0.4,"cog":105.3,"hdg":511,"seen":1796703206,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205532890","name":"TUIMELAAR","lat":51.315578,"lon":4.318457,"sog":0,"cog":360,"hdg":142,"seen":1796703320,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205532890","name":"TUIMELAAR","lat":51.315588,"lon":4.318435,"sog":0,"cog":360,"hdg":143,"seen":1796703922,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205532890","name":"TUIMELAAR","lat":51.315642,"lon":4.318462,"sog":0,"cog":360,"hdg":142,"seen":1796703490,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205533690","name":"CASA NOVA","lat":51.299085,"lon":4.271932,"sog":0,"cog":2.2,"hdg":87,"seen":1796703968,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205533990","name":"CAYENNE","lat":51.249233,"lon":4.361697,"sog":0,"cog":200,"hdg":332,"seen":1796703370,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205533990","name":"CAYENNE","lat":51.249235,"lon":4.361698,"sog":0,"cog":200,"hdg":332,"seen":1796703550,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205535390","name":"WAPPER","lat":51.255585,"lon":4.38083,"sog":0,"cog":360,"hdg":511,"seen":1796703159,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205537690","name":"AMBER","lat":51.047575,"lon":4.362168,"sog":0,"cog":360,"hdg":511,"seen":1796704376,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205537690","name":"AMBER","lat":51.047577,"lon":4.362122,"sog":0,"cog":360,"hdg":511,"seen":1796703476,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205538000","name":"ALBATROS","lat":51.268333,"lon":4.263602,"sog":0,"cog":26.4,"hdg":28,"seen":1796704119,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205540290","name":"DUBLIN","lat":51.242758,"lon":4.409247,"sog":0,"cog":360,"hdg":511,"seen":1796703552,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205543390","name":"OSIRIS","lat":51.279115,"lon":4.357803,"sog":0,"cog":360,"hdg":511,"seen":1796704278,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205544190","name":"SAVONA","lat":51.24871,"lon":4.37545,"sog":0,"cog":0,"hdg":511,"seen":1796703181,"type":89,"dest":"ANTWERPEN MARSHALLDO","len":110,"beam":12}
+{"mmsi":"205547790","name":"BELGOSAX","lat":51.063828,"lon":4.43051,"sog":1.2,"cog":350.7,"hdg":511,"seen":1796704260,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205547890","name":"NANAJESA","lat":51.079443,"lon":4.367028,"sog":0,"cog":360,"hdg":511,"seen":1796704118,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205547890","name":"NANAJESA","lat":51.079448,"lon":4.367027,"sog":0,"cog":360,"hdg":511,"seen":1796704058,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205550990","name":"VALOROSO","lat":51.049032,"lon":4.435662,"sog":0,"cog":360,"hdg":511,"seen":1796703986,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205550990","name":"VALOROSO","lat":51.049033,"lon":4.435663,"sog":0,"cog":360,"hdg":511,"seen":1796703457,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205551370","name":"L'INVERNO","lat":51.075047,"lon":4.365737,"sog":0,"cog":97.2,"hdg":511,"seen":1796703401,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205551370","name":"L'INVERNO","lat":51.075048,"lon":4.365777,"sog":0,"cog":0,"hdg":511,"seen":1796703942,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205551370","name":"L'INVERNO","lat":51.075072,"lon":4.365767,"sog":0,"cog":0,"hdg":511,"seen":1796704371,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205553890","name":"AVENGERS","lat":51.234413,"lon":4.435407,"sog":0,"cog":360,"hdg":511,"seen":1796703718,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205557290","name":"DESEO","lat":51.276383,"lon":4.352078,"sog":0,"cog":268,"hdg":305,"seen":1796703989,"type":79,"dest":"ZEEBRUGGE","len":110,"beam":17}
+{"mmsi":"205557290","name":"DESEO","lat":51.276402,"lon":4.352087,"sog":0,"cog":223,"hdg":305,"seen":1796703624,"type":79,"dest":"ZEEBRUGGE","len":110,"beam":17}
+{"mmsi":"205560690","name":"HAYLEY-ROSE","lat":51.25345,"lon":4.404583,"sog":0,"cog":235.2,"hdg":511,"seen":1796703549,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205562290","name":"JACKDAW","lat":51.238267,"lon":4.450528,"sog":0,"cog":360,"hdg":511,"seen":1796703540,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205562290","name":"JACKDAW","lat":51.238332,"lon":4.450542,"sog":0,"cog":360,"hdg":511,"seen":1796703180,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205563190","name":"ACHILLES","lat":51.236267,"lon":4.41074,"sog":0,"cog":360,"hdg":511,"seen":1796703524,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205563190","name":"ACHILLES","lat":51.23627,"lon":4.410728,"sog":0,"cog":360,"hdg":511,"seen":1796704243,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205565590","name":"RIVER DRONE 5","lat":51.255015,"lon":4.413355,"sog":0,"cog":360,"hdg":511,"seen":1796703703,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205566570","name":null,"lat":51.232802,"lon":4.415548,"sog":0.1,"cog":360,"hdg":511,"seen":1796703982,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205566570","name":null,"lat":51.232807,"lon":4.415575,"sog":0.9,"cog":360,"hdg":511,"seen":1796704102,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205566590","name":"VERA CRUZ","lat":51.28548,"lon":4.343622,"sog":0.1,"cog":7.6,"hdg":332,"seen":1796703695,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205566790","name":"VICI","lat":51.24613,"lon":4.371435,"sog":0,"cog":360,"hdg":511,"seen":1796704051,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205567590","name":"VENDETTA","lat":51.283053,"lon":4.33911,"sog":0,"cog":360,"hdg":511,"seen":1796703936,"type":79,"dest":"KANAALDOK B1","len":80,"beam":10}
+{"mmsi":"205567590","name":"VENDETTA","lat":51.283068,"lon":4.339112,"sog":0.1,"cog":360,"hdg":511,"seen":1796704296,"type":79,"dest":"KANAALDOK B1","len":80,"beam":10}
+{"mmsi":"205568190","name":"RIVER DRONE 7","lat":51.28185,"lon":4.379018,"sog":0,"cog":223.4,"hdg":271,"seen":1796703188,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205572290","name":"AQUA RUBY","lat":51.227833,"lon":4.396552,"sog":10.2,"cog":200.9,"hdg":511,"seen":1796704339,"type":69,"dest":"","len":31,"beam":7}
+{"mmsi":"205572290","name":"AQUA RUBY","lat":51.237695,"lon":4.383377,"sog":17.8,"cog":91.5,"hdg":511,"seen":1796704015,"type":69,"dest":"","len":31,"beam":7}
+{"mmsi":"205572290","name":"AQUA RUBY","lat":51.240092,"lon":4.345842,"sog":17.4,"cog":123.8,"hdg":511,"seen":1796703650,"type":69,"dest":"","len":31,"beam":7}
+{"mmsi":"205572490","name":"AQUA JADE","lat":51.224518,"lon":4.397212,"sog":0.2,"cog":33.4,"hdg":23,"seen":1796703284,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205572490","name":"AQUA JADE","lat":51.22466,"lon":4.397238,"sog":2.7,"cog":5.9,"hdg":16,"seen":1796703649,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205572490","name":"AQUA JADE","lat":51.23836,"lon":4.373447,"sog":19.6,"cog":270.7,"hdg":272,"seen":1796703984,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205572490","name":"AQUA JADE","lat":51.24414,"lon":4.340157,"sog":13.9,"cog":315.9,"hdg":320,"seen":1796704249,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205572590","name":"AQUA EMERALD","lat":51.243372,"lon":4.339383,"sog":10.4,"cog":137.6,"hdg":136,"seen":1796704324,"type":60,"dest":"","len":25,"beam":7}
+{"mmsi":"205572590","name":"AQUA EMERALD","lat":51.252247,"lon":4.321613,"sog":18.2,"cog":103.3,"hdg":108,"seen":1796704066,"type":60,"dest":"","len":25,"beam":7}
+{"mmsi":"205572590","name":"AQUA EMERALD","lat":51.293433,"lon":4.304543,"sog":19.5,"cog":109.7,"hdg":110,"seen":1796703296,"type":60,"dest":"","len":25,"beam":7}
+{"mmsi":"205572690","name":"AQUA DIAMOND","lat":51.249748,"lon":4.310508,"sog":0,"cog":270,"hdg":280,"seen":1796703630,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205572690","name":"AQUA DIAMOND","lat":51.249752,"lon":4.310512,"sog":0,"cog":251.1,"hdg":280,"seen":1796703270,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205572690","name":"AQUA DIAMOND","lat":51.251418,"lon":4.313003,"sog":13.5,"cog":89.4,"hdg":92,"seen":1796703926,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205572790","name":"AQUA CRYSTAL","lat":51.240593,"lon":4.346635,"sog":14.1,"cog":301.1,"hdg":511,"seen":1796703381,"type":69,"dest":"","len":26,"beam":8}
+{"mmsi":"205572790","name":"AQUA CRYSTAL","lat":51.249887,"lon":4.309173,"sog":6,"cog":298.4,"hdg":511,"seen":1796704040,"type":69,"dest":"","len":26,"beam":8}
+{"mmsi":"205572790","name":"AQUA CRYSTAL","lat":51.251445,"lon":4.315308,"sog":14.3,"cog":270.9,"hdg":511,"seen":1796703729,"type":69,"dest":"","len":26,"beam":8}
+{"mmsi":"205572790","name":"AQUA CRYSTAL","lat":51.265568,"lon":4.29741,"sog":5.8,"cog":357.4,"hdg":511,"seen":1796704371,"type":69,"dest":"","len":26,"beam":8}
+{"mmsi":"205573990","name":"SAINT TROPEZ","lat":51.261278,"lon":4.378705,"sog":0,"cog":267,"hdg":279,"seen":1796703251,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205575200","name":null,"lat":51.229083,"lon":4.410502,"sog":0,"cog":360,"hdg":511,"seen":1796704339,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205576790","name":"SCHELDEDAM","lat":51.25535,"lon":4.413987,"sog":0,"cog":360,"hdg":511,"seen":1796704024,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205576790","name":"SCHELDEDAM","lat":51.255373,"lon":4.413952,"sog":0,"cog":360,"hdg":511,"seen":1796703664,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205581390","name":"ELENA","lat":51.090042,"lon":4.345263,"sog":0,"cog":0,"hdg":511,"seen":1796703924,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205582990","name":null,"lat":51.228427,"lon":4.406073,"sog":0.1,"cog":360,"hdg":511,"seen":1796703704,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205588690","name":"ABRUZZO","lat":51.289118,"lon":4.25465,"sog":0,"cog":112,"hdg":212,"seen":1796703846,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205588790","name":"VENTURA","lat":51.282102,"lon":4.3599,"sog":0,"cog":183,"hdg":91,"seen":1796703294,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205590300","name":null,"lat":51.232722,"lon":4.414847,"sog":0,"cog":100.5,"hdg":511,"seen":1796704001,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205590390","name":"POLYBOTES","lat":51.238005,"lon":4.503222,"sog":0,"cog":29.5,"hdg":286,"seen":1796703408,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205590790","name":"CYGNUS","lat":51.292362,"lon":4.31,"sog":6.5,"cog":108.9,"hdg":511,"seen":1796704332,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205590790","name":"CYGNUS","lat":51.294912,"lon":4.297242,"sog":6.9,"cog":107.7,"hdg":511,"seen":1796704062,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205590790","name":"CYGNUS","lat":51.299047,"lon":4.282153,"sog":6.3,"cog":124.5,"hdg":511,"seen":1796703722,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205592390","name":"SCHELDESTROOM","lat":51.1755,"lon":4.330268,"sog":0,"cog":169,"hdg":178,"seen":1796703867,"type":99,"dest":"HOBOKEN KRUIBEKEN","len":30,"beam":10}
+{"mmsi":"205592390","name":"SCHELDESTROOM","lat":51.175867,"lon":4.328248,"sog":9,"cog":322.3,"hdg":306,"seen":1796704368,"type":99,"dest":"HOBOKEN KRUIBEKEN","len":30,"beam":10}
+{"mmsi":"205592390","name":"SCHELDESTROOM","lat":51.176405,"lon":4.325903,"sog":4.1,"cog":227.1,"hdg":204,"seen":1796703225,"type":99,"dest":"HOBOKEN KRUIBEKEN","len":30,"beam":10}
+{"mmsi":"205594590","name":"VOLT AIR 1","lat":51.251438,"lon":4.357445,"sog":0,"cog":88.6,"hdg":269,"seen":1796703250,"type":0,"dest":"","len":12,"beam":4}
+{"mmsi":"205595070","name":null,"lat":51.229088,"lon":4.408837,"sog":0,"cog":360,"hdg":511,"seen":1796703724,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205595070","name":null,"lat":51.229098,"lon":4.408855,"sog":0,"cog":360,"hdg":511,"seen":1796704264,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205596290","name":"DEWATERBUS 11","lat":51.249888,"lon":4.310543,"sog":0,"cog":209,"hdg":280,"seen":1796703584,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205596290","name":"DEWATERBUS 11","lat":51.24989,"lon":4.310542,"sog":0,"cog":209,"hdg":281,"seen":1796703235,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205596290","name":"DEWATERBUS 11","lat":51.24989,"lon":4.310545,"sog":0,"cog":209,"hdg":280,"seen":1796703984,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205596390","name":"DEWATERBUS 12","lat":51.249963,"lon":4.310565,"sog":0,"cog":60,"hdg":281,"seen":1796703592,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205596390","name":"DEWATERBUS 12","lat":51.249963,"lon":4.310565,"sog":0,"cog":60,"hdg":281,"seen":1796703841,"type":69,"dest":"","len":34,"beam":8}
+{"mmsi":"205598000","name":"RAVELINGEN","lat":51.225083,"lon":4.392847,"sog":0,"cog":199.3,"hdg":24,"seen":1796704318,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205616970","name":null,"lat":51.2296,"lon":4.410435,"sog":0,"cog":249.7,"hdg":511,"seen":1796703392,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205616970","name":null,"lat":51.229612,"lon":4.410395,"sog":0,"cog":249.7,"hdg":511,"seen":1796704292,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205621770","name":null,"lat":51.076258,"lon":4.364595,"sog":0,"cog":360,"hdg":511,"seen":1796703629,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205625000","name":"TUG 40","lat":51.31254,"lon":4.320513,"sog":0,"cog":195.9,"hdg":331,"seen":1796703540,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205625000","name":"TUG 40","lat":51.312555,"lon":4.320547,"sog":0,"cog":191.3,"hdg":329,"seen":1796704069,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205625000","name":"TUG 40","lat":51.312567,"lon":4.32051,"sog":0,"cog":226.1,"hdg":331,"seen":1796703229,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205625330","name":null,"lat":51.074865,"lon":4.365748,"sog":0,"cog":360,"hdg":511,"seen":1796703655,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205627000","name":"TUG 42","lat":51.310147,"lon":4.322238,"sog":0,"cog":339.2,"hdg":334,"seen":1796703651,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205628000","name":"TUG 43","lat":51.31023,"lon":4.322458,"sog":0,"cog":189.6,"hdg":333,"seen":1796703392,"type":52,"dest":"ANTWERP","len":30,"beam":13}
+{"mmsi":"205635400","name":null,"lat":51.23317,"lon":4.41495,"sog":0,"cog":360,"hdg":511,"seen":1796703977,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205635870","name":"WATER WILLOW","lat":51.23627,"lon":4.414923,"sog":0,"cog":243.4,"hdg":511,"seen":1796703689,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205636170","name":null,"lat":51.231365,"lon":4.393157,"sog":0,"cog":360,"hdg":511,"seen":1796704057,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205639000","name":"ZEESCHELDE","lat":51.225142,"lon":4.393133,"sog":0.1,"cog":323.1,"hdg":20,"seen":1796703624,"type":79,"dest":"ANTWERPEN","len":30,"beam":10}
+{"mmsi":"205639000","name":"ZEESCHELDE","lat":51.225178,"lon":4.393153,"sog":0.1,"cog":321.2,"hdg":21,"seen":1796703266,"type":79,"dest":"ANTWERPEN","len":30,"beam":10}
+{"mmsi":"205639570","name":"SUNNY","lat":51.232382,"lon":4.415472,"sog":0,"cog":17.8,"hdg":511,"seen":1796703577,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205665000","name":"ZEEASTER","lat":51.22468,"lon":4.392622,"sog":0,"cog":236.2,"hdg":26,"seen":1796703980,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205665000","name":"ZEEASTER","lat":51.224687,"lon":4.392627,"sog":0,"cog":272.6,"hdg":26,"seen":1796704352,"type":50,"dest":"","len":15,"beam":4}
+{"mmsi":"205682020","name":null,"lat":51.228743,"lon":4.40882,"sog":0,"cog":255.5,"hdg":511,"seen":1796703985,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205697770","name":"CANDOR","lat":51.230915,"lon":4.393542,"sog":0,"cog":360,"hdg":511,"seen":1796703830,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205710410","name":"FLORENCE","lat":51.236322,"lon":4.414712,"sog":0,"cog":360,"hdg":511,"seen":1796703859,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205739000","name":"HENRY DE VOS","lat":51.224707,"lon":4.392707,"sog":0,"cog":111.1,"hdg":22,"seen":1796704054,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205739000","name":"HENRY DE VOS","lat":51.224707,"lon":4.392713,"sog":0,"cog":111.1,"hdg":23,"seen":1796703325,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205739000","name":"HENRY DE VOS","lat":51.224707,"lon":4.392732,"sog":0,"cog":111.1,"hdg":23,"seen":1796704354,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205766000","name":"VB SEINE","lat":51.296458,"lon":4.286787,"sog":0.1,"cog":225.6,"hdg":291,"seen":1796703261,"type":52,"dest":"ANTWERPEN","len":29,"beam":10}
+{"mmsi":"205766000","name":"VB SEINE","lat":51.296465,"lon":4.286787,"sog":0,"cog":224.8,"hdg":293,"seen":1796704279,"type":52,"dest":"ANTWERPEN","len":29,"beam":10}
+{"mmsi":"205770710","name":"CHANI","lat":51.232473,"lon":4.41533,"sog":0,"cog":360,"hdg":511,"seen":1796703942,"type":99,"dest":"ANTWERPEN","len":12,"beam":4}
+{"mmsi":"205770710","name":"CHANI","lat":51.232477,"lon":4.415283,"sog":0,"cog":360,"hdg":511,"seen":1796703262,"type":99,"dest":"ANTWERPEN","len":12,"beam":4}
+{"mmsi":"205770710","name":"CHANI","lat":51.232505,"lon":4.415293,"sog":0,"cog":360,"hdg":511,"seen":1796704311,"type":99,"dest":"ANTWERPEN","len":12,"beam":4}
+{"mmsi":"205801030","name":"LIAH","lat":51.232668,"lon":4.415548,"sog":0,"cog":360,"hdg":511,"seen":1796704108,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205801030","name":null,"lat":51.232673,"lon":4.415528,"sog":0,"cog":360,"hdg":511,"seen":1796703569,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205801030","name":null,"lat":51.232677,"lon":4.41556,"sog":0,"cog":360,"hdg":511,"seen":1796703388,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205813830","name":"MARLOU","lat":51.296077,"lon":4.555243,"sog":0,"cog":239.6,"hdg":511,"seen":1796703587,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205815630","name":null,"lat":51.227675,"lon":4.392623,"sog":0.1,"cog":360,"hdg":511,"seen":1796703209,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205839400","name":null,"lat":51.228373,"lon":4.406948,"sog":0,"cog":323.6,"hdg":511,"seen":1796704006,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205849710","name":null,"lat":51.23315,"lon":4.415395,"sog":0,"cog":360,"hdg":511,"seen":1796703294,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205849710","name":null,"lat":51.233155,"lon":4.415388,"sog":0,"cog":360,"hdg":511,"seen":1796704374,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205961210","name":"PACIFIC WHITE DOLPHI","lat":51.228897,"lon":4.408167,"sog":0,"cog":164.3,"hdg":511,"seen":1796703238,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205964300","name":null,"lat":51.229037,"lon":4.41056,"sog":0,"cog":0,"hdg":511,"seen":1796703724,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"205978810","name":null,"lat":51.23492,"lon":4.415352,"sog":0,"cog":119.3,"hdg":511,"seen":1796704060,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"209177000","name":"WEC VERMEER","lat":51.255533,"lon":4.35398,"sog":0,"cog":230.6,"hdg":237,"seen":1796703813,"type":70,"dest":"BEANR","len":134,"beam":22}
+{"mmsi":"209216000","name":"FIDELIO","lat":51.288917,"lon":4.3346,"sog":0.1,"cog":301.1,"hdg":331,"seen":1796703843,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"209415000","name":"GIOCONDA","lat":51.254583,"lon":4.38038,"sog":0.1,"cog":309.8,"hdg":90,"seen":1796703374,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"209415000","name":"GIOCONDA","lat":51.254592,"lon":4.380362,"sog":0.1,"cog":317.5,"hdg":90,"seen":1796703734,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"209415000","name":"GIOCONDA","lat":51.25462,"lon":4.380403,"sog":0.1,"cog":325.2,"hdg":90,"seen":1796704274,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"211131790","name":"MAXINE DEYMANN","lat":51.284542,"lon":4.340408,"sog":2,"cog":150.3,"hdg":511,"seen":1796704104,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"211131790","name":"MAXINE DEYMANN","lat":51.287027,"lon":4.338112,"sog":2.8,"cog":154.9,"hdg":511,"seen":1796703844,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"211131790","name":"MAXINE DEYMANN","lat":51.294233,"lon":4.331935,"sog":4.3,"cog":151.3,"hdg":511,"seen":1796703354,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"211182170","name":"ASCHAFF","lat":51.242162,"lon":4.44809,"sog":0,"cog":360,"hdg":511,"seen":1796703712,"type":79,"dest":"MERKSEM","len":105,"beam":10}
+{"mmsi":"211237970","name":"LEONIE DEYMANN","lat":51.265318,"lon":4.287542,"sog":0,"cog":360,"hdg":511,"seen":1796703461,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"211237970","name":"LEONIE DEYMANN","lat":51.26532,"lon":4.28757,"sog":0,"cog":360,"hdg":511,"seen":1796703349,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"211237970","name":"LEONIE DEYMANN","lat":51.265332,"lon":4.28754,"sog":0,"cog":360,"hdg":511,"seen":1796704369,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"211265300","name":"SLOT TULLGARN","lat":51.24855,"lon":4.392553,"sog":0,"cog":360,"hdg":210,"seen":1796703883,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"211285490","name":"BRINJAL","lat":51.249563,"lon":4.393505,"sog":0,"cog":360,"hdg":511,"seen":1796703362,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"211402850","name":"ARGIE","lat":51.262903,"lon":4.27284,"sog":0.1,"cog":204.6,"hdg":258,"seen":1796703456,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"211455300","name":"SCHLOSS MAINAU","lat":51.249323,"lon":4.39225,"sog":0,"cog":0,"hdg":511,"seen":1796703261,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"211455300","name":"SCHLOSS MAINAU","lat":51.249323,"lon":4.39225,"sog":0,"cog":0,"hdg":511,"seen":1796703983,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"211455300","name":"SCHLOSS MAINAU","lat":51.249323,"lon":4.39225,"sog":0,"cog":0,"hdg":511,"seen":1796704341,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"211474450","name":"SCHLOSSFONTAINEBLEAU","lat":51.249583,"lon":4.392813,"sog":0,"cog":32.6,"hdg":511,"seen":1796703732,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"211474450","name":"SCHLOSSFONTAINEBLEAU","lat":51.249583,"lon":4.392813,"sog":0,"cog":32.6,"hdg":511,"seen":1796703922,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"211474450","name":"SCHLOSSFONTAINEBLEAU","lat":51.249583,"lon":4.392813,"sog":0,"cog":32.6,"hdg":511,"seen":1796704102,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"211560210","name":"AARBURG","lat":51.29922,"lon":4.293315,"sog":0,"cog":169.2,"hdg":511,"seen":1796703388,"type":79,"dest":"ANTWERPEN","len":135,"beam":12}
+{"mmsi":"211560210","name":"AARBURG","lat":51.29927,"lon":4.293475,"sog":0,"cog":146.3,"hdg":511,"seen":1796703818,"type":79,"dest":"ANTWERPEN","len":135,"beam":12}
+{"mmsi":"211560210","name":"AARBURG","lat":51.29931,"lon":4.293355,"sog":0,"cog":143.7,"hdg":511,"seen":1796703699,"type":79,"dest":"ANTWERPEN","len":135,"beam":12}
+{"mmsi":"211645330","name":"LUMINA","lat":51.26734,"lon":4.3707,"sog":0,"cog":360,"hdg":511,"seen":1796704047,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"211686000","name":"ANITA HAGEDORN","lat":51.246113,"lon":4.376643,"sog":0,"cog":295.6,"hdg":270,"seen":1796703535,"type":70,"dest":"BEANR","len":75,"beam":10}
+{"mmsi":"211886790","name":"SYLVIA DEYMANN","lat":51.299967,"lon":4.291122,"sog":0,"cog":181,"hdg":295,"seen":1796703616,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"226004860","name":"POULBOTE","lat":50.929498,"lon":4.680698,"sog":0,"cog":0,"hdg":511,"seen":1796703139,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"226004860","name":"POULBOTE","lat":50.929513,"lon":4.680683,"sog":0,"cog":0,"hdg":511,"seen":1796703818,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"226004860","name":"POULBOTE","lat":50.929563,"lon":4.680743,"sog":0,"cog":0,"hdg":511,"seen":1796703629,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"226017210","name":"VOLNAY","lat":51.255228,"lon":4.414663,"sog":0,"cog":360,"hdg":271,"seen":1796703325,"type":0,"dest":"ANTWERPEN 2E HAVENDO","len":85,"beam":9}
+{"mmsi":"226017210","name":"VOLNAY","lat":51.25523,"lon":4.414678,"sog":0,"cog":360,"hdg":270,"seen":1796703685,"type":0,"dest":"ANTWERPEN 2E HAVENDO","len":85,"beam":9}
+{"mmsi":"226017210","name":"VOLNAY","lat":51.255232,"lon":4.414675,"sog":0,"cog":360,"hdg":270,"seen":1796704306,"type":0,"dest":"ANTWERPEN 2E HAVENDO","len":85,"beam":9}
+{"mmsi":"226017210","name":"VOLNAY","lat":51.255237,"lon":4.414662,"sog":0,"cog":360,"hdg":270,"seen":1796703995,"type":0,"dest":"ANTWERPEN 2E HAVENDO","len":85,"beam":9}
+{"mmsi":"226021190","name":"RASENGAN","lat":51.258837,"lon":4.379838,"sog":0,"cog":360,"hdg":511,"seen":1796703476,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"231906000","name":"NOSSAN","lat":51.165882,"lon":4.330928,"sog":0,"cog":269.2,"hdg":356,"seen":1796703369,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"231906000","name":"NOSSAN","lat":51.165882,"lon":4.33093,"sog":0,"cog":160.9,"hdg":356,"seen":1796704048,"type":70,"dest":"BE HBN","len":89,"beam":13}
+{"mmsi":"235068328","name":"INDUS","lat":51.239497,"lon":4.398872,"sog":0,"cog":290,"hdg":221,"seen":1796703607,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"235068328","name":"INDUS","lat":51.239505,"lon":4.398867,"sog":0,"cog":290,"hdg":222,"seen":1796703967,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"235090353","name":"CHOUETTE","lat":51.229333,"lon":4.41054,"sog":0,"cog":360,"hdg":511,"seen":1796703352,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"235096859","name":"STOLT GREENSHANK","lat":51.253593,"lon":4.38303,"sog":0,"cog":82.6,"hdg":269,"seen":1796704074,"type":80,"dest":"BEANR","len":90,"beam":16}
+{"mmsi":"235096859","name":"STOLT GREENSHANK","lat":51.253607,"lon":4.38305,"sog":0,"cog":82.6,"hdg":269,"seen":1796703349,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"235105625","name":"LIAM-P","lat":51.220797,"lon":4.395273,"sog":0,"cog":0,"hdg":511,"seen":1796703665,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"235105625","name":"LIAM-P","lat":51.22082,"lon":4.395257,"sog":0,"cog":12,"hdg":511,"seen":1796704335,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244000715","name":null,"lat":51.228533,"lon":4.40903,"sog":0,"cog":360,"hdg":80,"seen":1796704356,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244000715","name":null,"lat":51.228553,"lon":4.409033,"sog":0,"cog":360,"hdg":511,"seen":1796703470,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244000757","name":null,"lat":51.232692,"lon":4.414543,"sog":0,"cog":360,"hdg":511,"seen":1796704279,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244000757","name":null,"lat":51.232703,"lon":4.41454,"sog":0,"cog":360,"hdg":511,"seen":1796703559,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244000876","name":"PRINSES","lat":51.248775,"lon":4.391995,"sog":0,"cog":142.3,"hdg":211,"seen":1796703585,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244000876","name":"PRINSES","lat":51.248777,"lon":4.391992,"sog":0,"cog":142.3,"hdg":210,"seen":1796704304,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244001498","name":"NATASJA","lat":51.090868,"lon":4.341507,"sog":0,"cog":360,"hdg":511,"seen":1796704023,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244002083","name":"MINNESOTA","lat":51.261537,"lon":4.369175,"sog":0,"cog":247.6,"hdg":269,"seen":1796703735,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244002083","name":"MINNESOTA","lat":51.26154,"lon":4.369177,"sog":0,"cog":247.6,"hdg":269,"seen":1796703916,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244002399","name":"PROVIDER","lat":51.260147,"lon":4.254973,"sog":0,"cog":181,"hdg":207,"seen":1796703141,"type":99,"dest":"KALLO","len":110,"beam":14}
+{"mmsi":"244002399","name":"PROVIDER","lat":51.26015,"lon":4.254983,"sog":0,"cog":283,"hdg":208,"seen":1796703859,"type":99,"dest":"KALLO","len":110,"beam":14}
+{"mmsi":"244002399","name":"PROVIDER","lat":51.260643,"lon":4.254922,"sog":1.2,"cog":12,"hdg":206,"seen":1796704281,"type":99,"dest":"KALLO","len":110,"beam":14}
+{"mmsi":"244003505","name":"ZEELEEUW","lat":51.25618,"lon":4.360103,"sog":0,"cog":360,"hdg":511,"seen":1796703690,"type":33,"dest":"ANTWERPEN","len":30,"beam":8}
+{"mmsi":"244003505","name":"ZEELEEUW","lat":51.256182,"lon":4.360113,"sog":0,"cog":360,"hdg":511,"seen":1796703329,"type":33,"dest":"ANTWERPEN","len":30,"beam":8}
+{"mmsi":"244004022","name":"CITO","lat":51.273012,"lon":4.358627,"sog":0,"cog":360,"hdg":128,"seen":1796703357,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244004022","name":"CITO","lat":51.273017,"lon":4.358628,"sog":0,"cog":360,"hdg":127,"seen":1796703540,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244010042","name":"TURQUOISE","lat":51.3106,"lon":4.31763,"sog":9,"cog":155.9,"hdg":511,"seen":1796703910,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244010042","name":"TURQUOISE","lat":51.317903,"lon":4.312615,"sog":9,"cog":156.6,"hdg":511,"seen":1796703722,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244010774","name":"SFORZO","lat":51.27766,"lon":4.328337,"sog":6,"cog":318.3,"hdg":316,"seen":1796703591,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244010774","name":"SFORZO","lat":51.284845,"lon":4.32284,"sog":9.3,"cog":346.7,"hdg":335,"seen":1796703822,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244010774","name":"SFORZO","lat":51.297178,"lon":4.295973,"sog":9.8,"cog":291.2,"hdg":288,"seen":1796704322,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244020721","name":"SYNTHESE 2","lat":51.248633,"lon":4.38037,"sog":0,"cog":178.9,"hdg":271,"seen":1796703151,"type":80,"dest":"STEIN","len":86,"beam":12}
+{"mmsi":"244020916","name":"THUNDERBIRD 3","lat":51.284943,"lon":4.25625,"sog":0,"cog":360,"hdg":511,"seen":1796703478,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244022677","name":"SORRENTO","lat":51.258497,"lon":4.414927,"sog":0,"cog":360,"hdg":511,"seen":1796703825,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244022677","name":"SORRENTO","lat":51.258507,"lon":4.414937,"sog":0,"cog":360,"hdg":511,"seen":1796704365,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244022677","name":"SORRENTO","lat":51.258513,"lon":4.414925,"sog":0,"cog":360,"hdg":511,"seen":1796703648,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244028532","name":null,"lat":51.22838,"lon":4.408053,"sog":0,"cog":360,"hdg":511,"seen":1796704242,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244030091","name":"ENDURANCE","lat":51.111223,"lon":4.299357,"sog":0,"cog":360,"hdg":511,"seen":1796703502,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244030091","name":"ENDURANCE","lat":51.111227,"lon":4.299323,"sog":0,"cog":360,"hdg":511,"seen":1796703892,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244030091","name":"ENDURANCE","lat":51.111227,"lon":4.29934,"sog":0,"cog":360,"hdg":511,"seen":1796703382,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244030091","name":"ENDURANCE","lat":51.111233,"lon":4.299345,"sog":0,"cog":360,"hdg":511,"seen":1796704102,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244030190","name":"VAER-WEL","lat":51.228867,"lon":4.407557,"sog":0,"cog":360,"hdg":511,"seen":1796703347,"type":37,"dest":"HEUSDEN","len":25,"beam":7}
+{"mmsi":"244030190","name":"VAER-WEL","lat":51.228867,"lon":4.407572,"sog":0.1,"cog":360,"hdg":511,"seen":1796703906,"type":37,"dest":"HEUSDEN","len":25,"beam":7}
+{"mmsi":"244030522","name":"MULTRATUG 33","lat":51.262988,"lon":4.286433,"sog":0.1,"cog":310.7,"hdg":134,"seen":1796703927,"type":31,"dest":"ANTWERPEN","len":30,"beam":14}
+{"mmsi":"244030522","name":"MULTRATUG 33","lat":51.263005,"lon":4.286423,"sog":0.1,"cog":304.5,"hdg":132,"seen":1796703377,"type":31,"dest":"ANTWERPEN","len":30,"beam":14}
+{"mmsi":"244030522","name":"MULTRATUG 33","lat":51.263012,"lon":4.286423,"sog":0.1,"cog":313.5,"hdg":136,"seen":1796703577,"type":31,"dest":"ANTWERPEN","len":30,"beam":14}
+{"mmsi":"244030765","name":"PASCAL","lat":51.229182,"lon":4.408835,"sog":0,"cog":16.8,"hdg":511,"seen":1796704287,"type":0,"dest":"WILLEMDOK_ANTWERP","len":22,"beam":6}
+{"mmsi":"244031318","name":"FARVEL","lat":51.273123,"lon":4.35872,"sog":0,"cog":268,"hdg":128,"seen":1796703667,"type":80,"dest":"ANTWERPEN 6E HAVENDO","len":135,"beam":19}
+{"mmsi":"244039456","name":"ZODIAC","lat":51.240342,"lon":4.37661,"sog":0,"cog":360,"hdg":83,"seen":1796703684,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244039456","name":"ZODIAC","lat":51.240345,"lon":4.376632,"sog":0,"cog":360,"hdg":83,"seen":1796703874,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244055798","name":"ZUDERSEE","lat":51.257897,"lon":4.360563,"sog":0.1,"cog":103.7,"hdg":511,"seen":1796704338,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244055798","name":"ZUDERSEE","lat":51.257907,"lon":4.360577,"sog":0,"cog":360,"hdg":511,"seen":1796704028,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244055798","name":"ZUDERSEE","lat":51.257918,"lon":4.360618,"sog":0,"cog":360,"hdg":511,"seen":1796703668,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244060192","name":"ELLEN","lat":51.26756,"lon":4.362278,"sog":0,"cog":17.3,"hdg":125,"seen":1796703671,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244060919","name":null,"lat":51.228355,"lon":4.40668,"sog":0,"cog":360,"hdg":511,"seen":1796704036,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244070355","name":"VALETE","lat":51.261638,"lon":4.357707,"sog":0,"cog":360,"hdg":271,"seen":1796703179,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244072872","name":"ALPHA","lat":51.298553,"lon":4.295952,"sog":0,"cog":225.7,"hdg":511,"seen":1796703137,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244085940","name":"MARMARA","lat":51.249595,"lon":4.350677,"sog":0,"cog":360,"hdg":133,"seen":1796703984,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244085940","name":"MARMARA","lat":51.249595,"lon":4.350688,"sog":0,"cog":360,"hdg":132,"seen":1796703644,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244085940","name":"MARMARA","lat":51.249618,"lon":4.350655,"sog":0,"cog":360,"hdg":133,"seen":1796703304,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244086794","name":"FLAG ALPHA","lat":51.252943,"lon":4.351003,"sog":0,"cog":9,"hdg":511,"seen":1796703396,"type":0,"dest":"","len":0,"beam":0}
+{"mmsi":"244086794","name":"FLAG ALPHA","lat":51.252943,"lon":4.351003,"sog":0,"cog":9,"hdg":511,"seen":1796703497,"type":0,"dest":"","len":0,"beam":0}
+{"mmsi":"244086794","name":"FLAG ALPHA","lat":51.252943,"lon":4.351003,"sog":0,"cog":9,"hdg":511,"seen":1796703916,"type":0,"dest":"","len":0,"beam":0}
+{"mmsi":"244086794","name":"FLAG ALPHA","lat":51.252943,"lon":4.351003,"sog":0,"cog":9,"hdg":511,"seen":1796704357,"type":0,"dest":"","len":0,"beam":0}
+{"mmsi":"244100187","name":"JOAH","lat":51.266903,"lon":4.363353,"sog":0,"cog":52.1,"hdg":306,"seen":1796703577,"type":89,"dest":"ANTWERPEN BEVRIJDING","len":135,"beam":18}
+{"mmsi":"244110986","name":null,"lat":51.228723,"lon":4.406387,"sog":0.1,"cog":360,"hdg":511,"seen":1796704362,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244110986","name":null,"lat":51.228732,"lon":4.406412,"sog":0,"cog":360,"hdg":511,"seen":1796703641,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244129541","name":"FLORIAN","lat":51.247853,"lon":4.350932,"sog":0,"cog":360,"hdg":511,"seen":1796703986,"type":80,"dest":"ANTWERPEN HAVENS","len":86,"beam":10}
+{"mmsi":"244129541","name":"FLORIAN","lat":51.247855,"lon":4.350927,"sog":0,"cog":360,"hdg":511,"seen":1796703511,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244131247","name":"HUYGENS","lat":51.248848,"lon":4.391723,"sog":0,"cog":360,"hdg":210,"seen":1796703877,"type":80,"dest":"ANTWERPEN KANAALDOK","len":111,"beam":13}
+{"mmsi":"244138436","name":"FIDELIS","lat":51.27921,"lon":4.36446,"sog":0,"cog":302.1,"hdg":511,"seen":1796703480,"type":79,"dest":"ESSEN","len":85,"beam":10}
+{"mmsi":"244140886","name":"SINJOOR","lat":51.246835,"lon":4.352635,"sog":0,"cog":82.7,"hdg":511,"seen":1796704025,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244140886","name":"SINJOOR","lat":51.24686,"lon":4.352635,"sog":0,"cog":87.3,"hdg":511,"seen":1796703626,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244153120","name":"ISABELLE","lat":51.228678,"lon":4.406352,"sog":0,"cog":360,"hdg":511,"seen":1796704368,"type":37,"dest":"","len":23,"beam":6}
+{"mmsi":"244153120","name":"ISABELLE","lat":51.22869,"lon":4.406358,"sog":0,"cog":360,"hdg":511,"seen":1796704062,"type":37,"dest":"","len":23,"beam":6}
+{"mmsi":"244153120","name":"ISABELLE","lat":51.228693,"lon":4.406352,"sog":0,"cog":360,"hdg":511,"seen":1796703148,"type":37,"dest":"","len":23,"beam":6}
+{"mmsi":"244153120","name":"ISABELLE","lat":51.228705,"lon":4.406375,"sog":0,"cog":360,"hdg":511,"seen":1796703568,"type":37,"dest":"","len":23,"beam":6}
+{"mmsi":"244190323","name":"AQUA TIBERIS","lat":51.247927,"lon":4.351002,"sog":0,"cog":360,"hdg":511,"seen":1796703979,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244239000","name":"EEMS SKY","lat":51.282098,"lon":4.357778,"sog":0,"cog":10.9,"hdg":270,"seen":1796703554,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244239000","name":"EEMS SKY","lat":51.2821,"lon":4.35777,"sog":0,"cog":10.9,"hdg":270,"seen":1796704092,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244371956","name":"ODESSA","lat":51.303868,"lon":4.327792,"sog":0,"cog":146.4,"hdg":60,"seen":1796703316,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244371956","name":"ODESSA","lat":51.303878,"lon":4.327808,"sog":0.1,"cog":353.1,"hdg":60,"seen":1796703626,"type":79,"dest":"LILLOBRUG","len":130,"beam":24}
+{"mmsi":"244371956","name":"ODESSA","lat":51.304363,"lon":4.329472,"sog":0.5,"cog":226.5,"hdg":225,"seen":1796703937,"type":79,"dest":"LILLOBRUG","len":130,"beam":24}
+{"mmsi":"244371956","name":"ODESSA","lat":51.304503,"lon":4.328895,"sog":2.9,"cog":269.9,"hdg":263,"seen":1796704364,"type":79,"dest":"LILLOBRUG","len":130,"beam":24}
+{"mmsi":"244377355","name":null,"lat":51.231407,"lon":4.392685,"sog":0,"cog":360,"hdg":511,"seen":1796703535,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244377355","name":null,"lat":51.231418,"lon":4.392683,"sog":0,"cog":360,"hdg":511,"seen":1796703175,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244378471","name":"SAMI","lat":51.253923,"lon":4.414607,"sog":0,"cog":360,"hdg":511,"seen":1796703159,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244383859","name":"ATLANTIS","lat":51.253012,"lon":4.373433,"sog":0,"cog":360,"hdg":89,"seen":1796704039,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244383859","name":"ATLANTIS","lat":51.253022,"lon":4.37345,"sog":0,"cog":360,"hdg":90,"seen":1796703609,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244383859","name":"ATLANTIS","lat":51.253037,"lon":4.373432,"sog":0,"cog":360,"hdg":90,"seen":1796704348,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244393450","name":"AT LAST","lat":51.228617,"lon":4.407688,"sog":0,"cog":360,"hdg":511,"seen":1796703364,"type":37,"dest":"ANTWERPEN STADSHAVE","len":20,"beam":6}
+{"mmsi":"244393450","name":"AT LAST","lat":51.228627,"lon":4.407702,"sog":0,"cog":360,"hdg":511,"seen":1796704274,"type":37,"dest":"ANTWERPEN STADSHAVE","len":20,"beam":6}
+{"mmsi":"244620737","name":"STAATSMAN","lat":51.271212,"lon":4.329872,"sog":0,"cog":274.5,"hdg":511,"seen":1796703837,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244620934","name":"EXPERIENCE","lat":51.318422,"lon":4.30783,"sog":0,"cog":360,"hdg":511,"seen":1796703714,"type":99,"dest":"BIO METHANOL CHEMIE","len":135,"beam":12}
+{"mmsi":"244630391","name":"PRESENT","lat":51.249323,"lon":4.389348,"sog":0,"cog":258.9,"hdg":511,"seen":1796703717,"type":0,"dest":"STEIN","len":0,"beam":0}
+{"mmsi":"244630391","name":"PRESENT","lat":51.249338,"lon":4.38934,"sog":0,"cog":238.4,"hdg":511,"seen":1796704377,"type":0,"dest":"STEIN","len":0,"beam":0}
+{"mmsi":"244630391","name":"PRESENT","lat":51.24937,"lon":4.389317,"sog":0,"cog":262.7,"hdg":511,"seen":1796703297,"type":0,"dest":"STEIN","len":0,"beam":0}
+{"mmsi":"244630814","name":"HOUSTON","lat":51.271593,"lon":4.361882,"sog":0,"cog":360,"hdg":511,"seen":1796704012,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244630814","name":"HOUSTON","lat":51.271608,"lon":4.361887,"sog":0,"cog":360,"hdg":511,"seen":1796703294,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244630814","name":"HOUSTON","lat":51.271622,"lon":4.361882,"sog":0,"cog":360,"hdg":511,"seen":1796704375,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244630882","name":"HENDRIK-D","lat":51.236882,"lon":4.449955,"sog":0,"cog":309.2,"hdg":71,"seen":1796703673,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244650711","name":"SOMTRANS XVI","lat":51.248582,"lon":4.375475,"sog":0,"cog":360,"hdg":511,"seen":1796703633,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244650711","name":"SOMTRANS XVI","lat":51.248605,"lon":4.37549,"sog":0,"cog":360,"hdg":511,"seen":1796704354,"type":89,"dest":"ROESELARE","len":110,"beam":12}
+{"mmsi":"244650753","name":"KITA","lat":51.262127,"lon":4.354513,"sog":0,"cog":360,"hdg":318,"seen":1796703684,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244650753","name":"KITA","lat":51.262142,"lon":4.354532,"sog":0,"cog":360,"hdg":318,"seen":1796703323,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244650849","name":"CAMARO II","lat":51.319435,"lon":4.31546,"sog":2.3,"cog":154.9,"hdg":511,"seen":1796704257,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244650931","name":"AQUILA","lat":51.25381,"lon":4.413452,"sog":0,"cog":304.2,"hdg":92,"seen":1796703508,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244650931","name":"AQUILA","lat":51.253815,"lon":4.413462,"sog":0,"cog":279.5,"hdg":93,"seen":1796703149,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244650954","name":"CAMARO VII","lat":51.315835,"lon":4.275797,"sog":0,"cog":360,"hdg":511,"seen":1796704292,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244660048","name":"SYNTHESE 3","lat":51.310912,"lon":4.315817,"sog":0,"cog":295.6,"hdg":511,"seen":1796703703,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244660048","name":"SYNTHESE 3","lat":51.310912,"lon":4.315817,"sog":0,"cog":295.6,"hdg":511,"seen":1796704059,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244660065","name":"ANDA","lat":51.279387,"lon":4.383682,"sog":0,"cog":310.9,"hdg":270,"seen":1796703738,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244660172","name":"HERMANNA","lat":51.26192,"lon":4.354525,"sog":0,"cog":187.1,"hdg":511,"seen":1796703389,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244660172","name":"HERMANNA","lat":51.261938,"lon":4.354557,"sog":0,"cog":179.1,"hdg":511,"seen":1796704029,"type":80,"dest":"ANTWERPSE HAVEN - MA","len":135,"beam":13}
+{"mmsi":"244660172","name":"HERMANNA","lat":51.26195,"lon":4.35456,"sog":0,"cog":182.4,"hdg":511,"seen":1796703465,"type":80,"dest":"ANTWERPSE HAVEN - MA","len":135,"beam":13}
+{"mmsi":"244660172","name":"HERMANNA","lat":51.261955,"lon":4.354472,"sog":0,"cog":163.8,"hdg":511,"seen":1796704278,"type":80,"dest":"ANTWERPSE HAVEN - MA","len":135,"beam":13}
+{"mmsi":"244660201","name":"MARLA DUO","lat":51.270278,"lon":4.305568,"sog":4.2,"cog":219.3,"hdg":511,"seen":1796704103,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244660201","name":"MARLA DUO","lat":51.271312,"lon":4.307013,"sog":4.2,"cog":215.4,"hdg":511,"seen":1796704032,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244660201","name":"MARLA DUO","lat":51.282197,"lon":4.321677,"sog":3.7,"cog":206.3,"hdg":511,"seen":1796703293,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244660445","name":"ANDROMEDA","lat":51.090237,"lon":4.34261,"sog":0,"cog":353.3,"hdg":511,"seen":1796703803,"type":20,"dest":"ZOETERWOUDE","len":68,"beam":9}
+{"mmsi":"244660445","name":"ANDROMEDA","lat":51.090237,"lon":4.342612,"sog":0,"cog":353.3,"hdg":511,"seen":1796703173,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244660534","name":"JULIA","lat":51.246938,"lon":4.352732,"sog":0,"cog":360,"hdg":511,"seen":1796703605,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244660534","name":"JULIA","lat":51.246947,"lon":4.352727,"sog":0,"cog":360,"hdg":511,"seen":1796703334,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244660534","name":"JULIA","lat":51.246952,"lon":4.35275,"sog":0,"cog":360,"hdg":511,"seen":1796704025,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244660534","name":"JULIA","lat":51.246973,"lon":4.35273,"sog":0,"cog":360,"hdg":511,"seen":1796704325,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244660660","name":"ADDIO","lat":51.27918,"lon":4.366477,"sog":0,"cog":213.4,"hdg":270,"seen":1796703662,"type":79,"dest":"NVT","len":80,"beam":9}
+{"mmsi":"244660716","name":"JAGER","lat":51.303672,"lon":4.268767,"sog":0,"cog":360,"hdg":511,"seen":1796703336,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244660723","name":"ARDITO","lat":51.264765,"lon":4.286717,"sog":0,"cog":142.1,"hdg":48,"seen":1796703715,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244660819","name":"VOORBURG","lat":51.262395,"lon":4.267855,"sog":0,"cog":171.6,"hdg":511,"seen":1796703347,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244660974","name":"ATLAS","lat":51.257262,"lon":4.40363,"sog":0,"cog":331.7,"hdg":511,"seen":1796703606,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244660978","name":"ANNIE IV","lat":51.220892,"lon":4.395195,"sog":0,"cog":360,"hdg":511,"seen":1796704288,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244660978","name":"ANNIE IV","lat":51.220905,"lon":4.395147,"sog":0,"cog":360,"hdg":511,"seen":1796703338,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244660979","name":"ANNIE III","lat":51.205555,"lon":4.377137,"sog":0,"cog":360,"hdg":511,"seen":1796703218,"type":31,"dest":"ANTWERPEN","len":22,"beam":6}
+{"mmsi":"244660979","name":"ANNIE III","lat":51.20557,"lon":4.377115,"sog":0,"cog":360,"hdg":511,"seen":1796704290,"type":31,"dest":"ANTWERPEN","len":22,"beam":6}
+{"mmsi":"244670092","name":"LEJOMA","lat":51.24084,"lon":4.4169,"sog":0,"cog":74.5,"hdg":111,"seen":1796703570,"type":79,"dest":"ANTWERPEN","len":86,"beam":9}
+{"mmsi":"244670092","name":"LEJOMA","lat":51.240845,"lon":4.416915,"sog":0,"cog":222.7,"hdg":111,"seen":1796704111,"type":79,"dest":"ANTWERPEN","len":86,"beam":9}
+{"mmsi":"244670191","name":"ST ANTONIUS","lat":51.315372,"lon":4.278277,"sog":0,"cog":82,"hdg":178,"seen":1796703180,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244670217","name":"MATHILDE","lat":51.196088,"lon":4.63909,"sog":0,"cog":287.6,"hdg":96,"seen":1796704044,"type":79,"dest":"ALBERTKANAAL","len":85,"beam":10}
+{"mmsi":"244670217","name":"MATHILDE","lat":51.196092,"lon":4.639097,"sog":0,"cog":308.2,"hdg":96,"seen":1796703686,"type":79,"dest":"ALBERTKANAAL","len":85,"beam":10}
+{"mmsi":"244670275","name":"LEHAR","lat":51.27952,"lon":4.38412,"sog":0,"cog":277.6,"hdg":511,"seen":1796704377,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244670338","name":"VALK","lat":51.239013,"lon":4.398235,"sog":0,"cog":236.6,"hdg":511,"seen":1796704103,"type":90,"dest":"5E HAVENDOK","len":24,"beam":6}
+{"mmsi":"244670338","name":"VALK","lat":51.239025,"lon":4.398183,"sog":0,"cog":243.8,"hdg":511,"seen":1796703853,"type":90,"dest":"5E HAVENDOK","len":24,"beam":6}
+{"mmsi":"244670338","name":"VALK","lat":51.23908,"lon":4.398205,"sog":0,"cog":241.7,"hdg":511,"seen":1796703673,"type":90,"dest":"5E HAVENDOK","len":24,"beam":6}
+{"mmsi":"244670356","name":"VICTORIA","lat":51.25538,"lon":4.411038,"sog":0,"cog":96,"hdg":270,"seen":1796703353,"type":99,"dest":"DEURGANCKDOK","len":70,"beam":12}
+{"mmsi":"244670478","name":"RUMARDO","lat":51.253735,"lon":4.413378,"sog":0,"cog":249.8,"hdg":511,"seen":1796703144,"type":79,"dest":"NVT","len":110,"beam":12}
+{"mmsi":"244670478","name":"RUMARDO","lat":51.253737,"lon":4.41342,"sog":0,"cog":243.1,"hdg":511,"seen":1796703689,"type":79,"dest":"NVT","len":110,"beam":12}
+{"mmsi":"244670478","name":"RUMARDO","lat":51.253747,"lon":4.41339,"sog":0,"cog":242.8,"hdg":511,"seen":1796703863,"type":79,"dest":"NVT","len":110,"beam":12}
+{"mmsi":"244670512","name":"GREENFORD","lat":51.110212,"lon":4.29979,"sog":0,"cog":285.9,"hdg":511,"seen":1796703293,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244670512","name":"GREENFORD","lat":51.110223,"lon":4.2998,"sog":0,"cog":272.5,"hdg":511,"seen":1796704014,"type":79,"dest":"DAT HOORD U NOG","len":50,"beam":6}
+{"mmsi":"244670602","name":"SQUEEZE","lat":51.23249,"lon":4.4197,"sog":0,"cog":254.2,"hdg":511,"seen":1796704003,"type":90,"dest":"ANTWERPEN","len":39,"beam":5}
+{"mmsi":"244670658","name":"MI-DESEO","lat":51.255368,"lon":4.374648,"sog":0,"cog":28,"hdg":270,"seen":1796704100,"type":80,"dest":"ANTWERPEN INSTEEKDOK","len":135,"beam":14}
+{"mmsi":"244670658","name":"MI-DESEO","lat":51.25537,"lon":4.374653,"sog":0,"cog":28,"hdg":269,"seen":1796703920,"type":80,"dest":"ANTWERPEN INSTEEKDOK","len":135,"beam":14}
+{"mmsi":"244670809","name":"ATLANTIC PARTNER","lat":51.298417,"lon":4.29565,"sog":0,"cog":199.5,"hdg":511,"seen":1796704267,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244690044","name":"AVONTUUR","lat":51.23492,"lon":4.441847,"sog":6.3,"cog":261.5,"hdg":511,"seen":1796703400,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244690044","name":"AVONTUUR","lat":51.236473,"lon":4.431487,"sog":5,"cog":301.7,"hdg":511,"seen":1796703639,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244690044","name":"AVONTUUR","lat":51.23951,"lon":4.423695,"sog":5.1,"cog":296.7,"hdg":511,"seen":1796703880,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244690044","name":"AVONTUUR","lat":51.243367,"lon":4.403545,"sog":7.7,"cog":280.6,"hdg":511,"seen":1796704350,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244690053","name":"GILDENBURG","lat":51.252007,"lon":4.40534,"sog":0,"cog":248.7,"hdg":511,"seen":1796703536,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244690078","name":"OLYMPIC","lat":51.258348,"lon":4.325493,"sog":0,"cog":0,"hdg":511,"seen":1796703686,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244690203","name":"HADASSA","lat":51.240583,"lon":4.449403,"sog":0,"cog":271.4,"hdg":511,"seen":1796703988,"type":70,"dest":"HANAU","len":86,"beam":10}
+{"mmsi":"244690203","name":"HADASSA","lat":51.240587,"lon":4.44949,"sog":0,"cog":255.6,"hdg":511,"seen":1796704359,"type":70,"dest":"HANAU","len":86,"beam":10}
+{"mmsi":"244690203","name":"HADASSA","lat":51.24059,"lon":4.449455,"sog":0,"cog":284.1,"hdg":511,"seen":1796703680,"type":70,"dest":"HANAU","len":86,"beam":10}
+{"mmsi":"244690203","name":"HADASSA","lat":51.240595,"lon":4.449452,"sog":0,"cog":276.7,"hdg":511,"seen":1796703289,"type":70,"dest":"HANAU","len":86,"beam":10}
+{"mmsi":"244690360","name":"WADDENZEE","lat":51.202183,"lon":4.366062,"sog":0,"cog":360,"hdg":511,"seen":1796703619,"type":79,"dest":"ANTWERPEN 2E HAVEND","len":62,"beam":17}
+{"mmsi":"244690375","name":"PIZ ALPETTA","lat":51.248638,"lon":4.357357,"sog":0,"cog":360,"hdg":511,"seen":1796704092,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244700012","name":"WATERWEG","lat":51.20226,"lon":4.365957,"sog":0,"cog":360,"hdg":252,"seen":1796704098,"type":79,"dest":"ANTWERPEN","len":53,"beam":9}
+{"mmsi":"244700196","name":"JUNIOR","lat":51.24733,"lon":4.351958,"sog":0,"cog":204,"hdg":511,"seen":1796703612,"type":70,"dest":"ANTWERPEN","len":0,"beam":0}
+{"mmsi":"244700196","name":"JUNIOR","lat":51.24733,"lon":4.351958,"sog":0,"cog":204,"hdg":511,"seen":1796704333,"type":70,"dest":"ANTWERPEN","len":0,"beam":0}
+{"mmsi":"244700232","name":"BO NOLA","lat":51.309122,"lon":4.323375,"sog":0,"cog":360,"hdg":511,"seen":1796703626,"type":79,"dest":"LISSEWEGE","len":80,"beam":9}
+{"mmsi":"244700232","name":"BO NOLA","lat":51.309127,"lon":4.323372,"sog":0,"cog":360,"hdg":511,"seen":1796703806,"type":79,"dest":"LISSEWEGE","len":80,"beam":9}
+{"mmsi":"244700232","name":"BO NOLA","lat":51.309127,"lon":4.323375,"sog":0,"cog":360,"hdg":511,"seen":1796703405,"type":79,"dest":"LISSEWEGE","len":80,"beam":9}
+{"mmsi":"244700239","name":"JANNA","lat":51.233837,"lon":4.437592,"sog":0,"cog":360,"hdg":511,"seen":1796703686,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244700239","name":"JANNA","lat":51.233837,"lon":4.437595,"sog":0,"cog":360,"hdg":511,"seen":1796703327,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244700239","name":"JANNA","lat":51.233845,"lon":4.437592,"sog":0,"cog":360,"hdg":511,"seen":1796703864,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244700326","name":"PATRICIA","lat":51.253133,"lon":4.371233,"sog":0,"cog":126.6,"hdg":90,"seen":1796703149,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244700448","name":"NJORD","lat":51.304433,"lon":4.330583,"sog":0,"cog":360,"hdg":511,"seen":1796703396,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244700448","name":"NJORD","lat":51.304448,"lon":4.330558,"sog":0,"cog":360,"hdg":511,"seen":1796703696,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244700448","name":"NJORD","lat":51.304455,"lon":4.33058,"sog":0,"cog":360,"hdg":511,"seen":1796703957,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244700468","name":"JOHNNY","lat":51.30277,"lon":4.322705,"sog":0,"cog":336.8,"hdg":511,"seen":1796703800,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244700704","name":"PUR SANG","lat":51.287688,"lon":4.341832,"sog":0,"cog":360,"hdg":511,"seen":1796703610,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244700890","name":"MAC 12","lat":51.255153,"lon":4.37813,"sog":0,"cog":360,"hdg":511,"seen":1796703643,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244700905","name":"KALAHARI","lat":51.271722,"lon":4.332688,"sog":0,"cog":347.9,"hdg":75,"seen":1796704100,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244710038","name":"HELENA ADRIAAN","lat":51.247817,"lon":4.4052,"sog":0,"cog":159.4,"hdg":332,"seen":1796704367,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244710113","name":"LUMMIE","lat":51.246173,"lon":4.366412,"sog":0,"cog":250.4,"hdg":511,"seen":1796703703,"type":70,"dest":"","len":22,"beam":5}
+{"mmsi":"244710113","name":"LUMMIE","lat":51.246183,"lon":4.36639,"sog":0,"cog":261,"hdg":511,"seen":1796703273,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244710113","name":"LUMMIE","lat":51.246187,"lon":4.36641,"sog":0,"cog":245.6,"hdg":511,"seen":1796704074,"type":70,"dest":"","len":22,"beam":5}
+{"mmsi":"244710113","name":"LUMMIE","lat":51.246193,"lon":4.366397,"sog":0,"cog":243,"hdg":511,"seen":1796704333,"type":70,"dest":"","len":22,"beam":5}
+{"mmsi":"244710186","name":"NAVIGATIE","lat":51.275892,"lon":4.313393,"sog":6,"cog":233.9,"hdg":231,"seen":1796703973,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244710186","name":"NAVIGATIE","lat":51.280292,"lon":4.322482,"sog":3.9,"cog":251.9,"hdg":226,"seen":1796703677,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244710348","name":"PROGRESSO","lat":51.304338,"lon":4.269088,"sog":0.9,"cog":360,"hdg":511,"seen":1796703810,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244710901","name":"FIDES","lat":51.253433,"lon":4.404508,"sog":0,"cog":0,"hdg":511,"seen":1796703984,"type":79,"dest":"@@H@@@F'","len":63,"beam":7}
+{"mmsi":"244723789","name":"CURA","lat":51.195815,"lon":4.64587,"sog":7,"cog":103.3,"hdg":106,"seen":1796704023,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244723789","name":"CURA","lat":51.20377,"lon":4.609677,"sog":6.8,"cog":118.5,"hdg":118,"seen":1796703275,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244730083","name":"CHRISTINE","lat":51.284227,"lon":4.344683,"sog":0,"cog":126.5,"hdg":511,"seen":1796704038,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244730150","name":"VINOTRA 10","lat":51.266537,"lon":4.340783,"sog":0,"cog":360,"hdg":511,"seen":1796703940,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244730446","name":"LEANDER","lat":51.239427,"lon":4.418533,"sog":0,"cog":360,"hdg":511,"seen":1796703244,"type":99,"dest":"","len":13,"beam":5}
+{"mmsi":"244730446","name":"LEANDER","lat":51.239432,"lon":4.41853,"sog":0,"cog":360,"hdg":511,"seen":1796703794,"type":99,"dest":"","len":13,"beam":5}
+{"mmsi":"244730446","name":"LEANDER","lat":51.239433,"lon":4.418535,"sog":0,"cog":360,"hdg":511,"seen":1796703613,"type":99,"dest":"","len":13,"beam":5}
+{"mmsi":"244730899","name":"STANFORD","lat":51.267872,"lon":4.303202,"sog":7.6,"cog":220,"hdg":511,"seen":1796704313,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244730899","name":"STANFORD","lat":51.277072,"lon":4.316652,"sog":7.5,"cog":225.2,"hdg":511,"seen":1796703953,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244730961","name":"ANCONA","lat":51.25011,"lon":4.391483,"sog":0,"cog":360,"hdg":511,"seen":1796703190,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244730961","name":"ANCONA","lat":51.250132,"lon":4.391478,"sog":0,"cog":360,"hdg":511,"seen":1796703910,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244740509","name":"TROPICAL DUTCH","lat":51.228982,"lon":4.408813,"sog":0.1,"cog":360,"hdg":511,"seen":1796703269,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244740509","name":"TROPICAL DUTCH","lat":51.228987,"lon":4.408782,"sog":0,"cog":360,"hdg":511,"seen":1796703464,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244740874","name":"INITIA","lat":51.184903,"lon":4.326682,"sog":0,"cog":360,"hdg":17,"seen":1796704315,"type":79,"dest":"HEMIKSEM","len":135,"beam":12}
+{"mmsi":"244740893","name":null,"lat":51.22902,"lon":4.409773,"sog":0,"cog":360,"hdg":511,"seen":1796703135,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244740921","name":"MULTRATUG 6","lat":51.297665,"lon":4.295125,"sog":10.1,"cog":292.8,"hdg":291,"seen":1796703270,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244740921","name":"MULTRATUG 6","lat":51.306065,"lon":4.277487,"sog":9.8,"cog":333.2,"hdg":337,"seen":1796703580,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244740921","name":"MULTRATUG 6","lat":51.317525,"lon":4.273962,"sog":9.9,"cog":5.9,"hdg":5,"seen":1796703840,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244750018","name":"RELINQUENDA","lat":51.245272,"lon":4.39569,"sog":0,"cog":360,"hdg":511,"seen":1796704298,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244750486","name":"AUWE NEEL","lat":51.229645,"lon":4.405973,"sog":0,"cog":360,"hdg":511,"seen":1796704285,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244750486","name":"AUWE NEEL","lat":51.229648,"lon":4.40593,"sog":0,"cog":360,"hdg":511,"seen":1796703485,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244750486","name":"AUWE NEEL","lat":51.22965,"lon":4.405903,"sog":0,"cog":360,"hdg":511,"seen":1796703365,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244850969","name":"DEO VOLENTE","lat":50.922198,"lon":4.697263,"sog":0,"cog":240.3,"hdg":511,"seen":1796704044,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244850969","name":"DEO VOLENTE","lat":50.922258,"lon":4.697205,"sog":0,"cog":230.3,"hdg":511,"seen":1796703584,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244850969","name":"DEO VOLENTE","lat":50.922278,"lon":4.697225,"sog":0,"cog":235.5,"hdg":511,"seen":1796703233,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"244870461","name":"ZEMBLA","lat":51.315585,"lon":4.276213,"sog":0,"cog":268.1,"hdg":356,"seen":1796703196,"type":99,"dest":"KOLN","len":135,"beam":18}
+{"mmsi":"244870461","name":"ZEMBLA","lat":51.315587,"lon":4.27621,"sog":0,"cog":268.1,"hdg":356,"seen":1796704095,"type":99,"dest":"KOLN","len":135,"beam":18}
+{"mmsi":"244870902","name":"EQUILIBRE","lat":51.228838,"lon":4.406112,"sog":0,"cog":360,"hdg":511,"seen":1796704274,"type":37,"dest":"ANTWERPEN","len":21,"beam":6}
+{"mmsi":"244870902","name":"EQUILIBRE","lat":51.228858,"lon":4.406105,"sog":0,"cog":360,"hdg":511,"seen":1796703835,"type":37,"dest":"ANTWERPEN","len":21,"beam":6}
+{"mmsi":"245070000","name":"EEMS SUN","lat":51.176552,"lon":4.327188,"sog":5.9,"cog":180.2,"hdg":178,"seen":1796704037,"type":70,"dest":"BE WLB","len":84,"beam":12}
+{"mmsi":"245070000","name":"EEMS SUN","lat":51.184913,"lon":4.328973,"sog":5.7,"cog":193,"hdg":192,"seen":1796703726,"type":70,"dest":"BE WLB","len":84,"beam":12}
+{"mmsi":"245091000","name":"DELFBORG","lat":51.250213,"lon":4.403158,"sog":0,"cog":340.5,"hdg":333,"seen":1796703158,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"245305000","name":"GEMINI","lat":51.249497,"lon":4.307238,"sog":0,"cog":20,"hdg":206,"seen":1796703733,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"245497000","name":"EEMS DOLLARD","lat":51.090333,"lon":4.34476,"sog":0,"cog":118.2,"hdg":318,"seen":1796703597,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"246211000","name":"CONDOR","lat":51.121217,"lon":4.303842,"sog":3.6,"cog":194.4,"hdg":196,"seen":1796704098,"type":52,"dest":"","len":24,"beam":10}
+{"mmsi":"246211000","name":"CONDOR","lat":51.122385,"lon":4.304382,"sog":3.5,"cog":197.8,"hdg":195,"seen":1796704026,"type":52,"dest":"","len":24,"beam":10}
+{"mmsi":"246211000","name":"CONDOR","lat":51.122825,"lon":4.305385,"sog":3.7,"cog":195.3,"hdg":199,"seen":1796703489,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"246522000","name":"CATHMA","lat":51.25986,"lon":4.408438,"sog":0,"cog":0,"hdg":92,"seen":1796703274,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"246614000","name":"FLORETGRACHT","lat":51.281793,"lon":4.381582,"sog":0,"cog":347.3,"hdg":90,"seen":1796703456,"type":70,"dest":"BEANR","len":137,"beam":19}
+{"mmsi":"246614000","name":"FLORETGRACHT","lat":51.281793,"lon":4.381582,"sog":0,"cog":358.9,"hdg":89,"seen":1796703985,"type":70,"dest":"BEANR","len":137,"beam":19}
+{"mmsi":"246614000","name":"FLORETGRACHT","lat":51.281795,"lon":4.381582,"sog":0,"cog":324,"hdg":90,"seen":1796703262,"type":70,"dest":"BEANR","len":137,"beam":19}
+{"mmsi":"253000037","name":"APOLLO","lat":51.273235,"lon":4.333295,"sog":0,"cog":92.3,"hdg":511,"seen":1796704120,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"253242276","name":"BO CHRIS JR","lat":51.254345,"lon":4.414637,"sog":0,"cog":81.3,"hdg":511,"seen":1796703468,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"253242440","name":"SIROCCO","lat":51.303367,"lon":4.273157,"sog":7.3,"cog":28.8,"hdg":18,"seen":1796703708,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"253242440","name":"SIROCCO","lat":51.312515,"lon":4.273608,"sog":8.2,"cog":2.9,"hdg":5,"seen":1796703969,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"253413000","name":"SAMSON","lat":51.248477,"lon":4.307825,"sog":0,"cog":231.5,"hdg":511,"seen":1796703629,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"253811000","name":"COSETTE","lat":51.25022,"lon":4.3919,"sog":0,"cog":319.2,"hdg":118,"seen":1796703804,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"253811000","name":"COSETTE","lat":51.250235,"lon":4.391902,"sog":0,"cog":319.2,"hdg":118,"seen":1796703503,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"253811000","name":"COSETTE","lat":51.250238,"lon":4.391918,"sog":0,"cog":319.2,"hdg":117,"seen":1796704354,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"253811000","name":"COSETTE","lat":51.25025,"lon":4.391898,"sog":0,"cog":319.2,"hdg":117,"seen":1796703134,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"255714000","name":"PHILIPP ESSBERGER","lat":51.260248,"lon":4.3379,"sog":0,"cog":253.8,"hdg":210,"seen":1796703836,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"255892000","name":"EBERHART ESSBERGER","lat":51.28504,"lon":4.322585,"sog":12.4,"cog":344.2,"hdg":332,"seen":1796703399,"type":80,"dest":"BE HEX","len":120,"beam":18}
+{"mmsi":"255892000","name":"EBERHART ESSBERGER","lat":51.290697,"lon":4.316178,"sog":12.8,"cog":312.1,"hdg":304,"seen":1796703519,"type":80,"dest":"BE HEX","len":120,"beam":18}
+{"mmsi":"255892000","name":"EBERHART ESSBERGER","lat":51.304457,"lon":4.277737,"sog":11.5,"cog":328.7,"hdg":333,"seen":1796704009,"type":80,"dest":"BE HEX","len":120,"beam":18}
+{"mmsi":"255915695","name":"CMA CGM ZINGARO","lat":51.295527,"lon":4.268005,"sog":0,"cog":17.7,"hdg":33,"seen":1796703680,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"255915695","name":"CMA CGM ZINGARO","lat":51.295527,"lon":4.268055,"sog":0,"cog":17.7,"hdg":33,"seen":1796703144,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"255915695","name":"CMA CGM ZINGARO","lat":51.295545,"lon":4.268055,"sog":0,"cog":17.7,"hdg":33,"seen":1796703863,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"255916110","name":"FAIRPLAY XI","lat":51.290368,"lon":4.260692,"sog":5,"cog":33.1,"hdg":214,"seen":1796703207,"type":52,"dest":"ANTWERP","len":26,"beam":14}
+{"mmsi":"255916110","name":"FAIRPLAY XI","lat":51.298618,"lon":4.269717,"sog":5.1,"cog":35,"hdg":211,"seen":1796703696,"type":52,"dest":"ANTWERP","len":26,"beam":14}
+{"mmsi":"255916110","name":"FAIRPLAY XI","lat":51.306742,"lon":4.275702,"sog":9.1,"cog":359.3,"hdg":181,"seen":1796703947,"type":52,"dest":"ANTWERP","len":26,"beam":14}
+{"mmsi":"255916110","name":"FAIRPLAY XI","lat":51.316658,"lon":4.273612,"sog":6.3,"cog":1.9,"hdg":185,"seen":1796704268,"type":52,"dest":"ANTWERP","len":26,"beam":14}
+{"mmsi":"255917360","name":"MSC CORUNA VI","lat":51.30126,"lon":4.266882,"sog":0,"cog":236.4,"hdg":31,"seen":1796703394,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"255917360","name":"MSC CORUNA VI","lat":51.30128,"lon":4.266928,"sog":0,"cog":236.4,"hdg":31,"seen":1796704292,"type":74,"dest":"GBLGP>BEANR","len":270,"beam":40}
+{"mmsi":"257870000","name":"NORVAAG","lat":51.075692,"lon":4.362422,"sog":0,"cog":74.2,"hdg":151,"seen":1796703261,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"269057414","name":"VIKING SKADI","lat":51.239055,"lon":4.463468,"sog":5.9,"cog":261.8,"hdg":262,"seen":1796704256,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"269057414","name":"VIKING SKADI","lat":51.239873,"lon":4.49164,"sog":6.3,"cog":286.5,"hdg":286,"seen":1796703606,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"269057522","name":"AILENA","lat":51.25569,"lon":4.368305,"sog":0,"cog":360,"hdg":511,"seen":1796704313,"type":80,"dest":"ANTWERPSE HAVEN - HA","len":110,"beam":11}
+{"mmsi":"269057522","name":"AILENA","lat":51.2557,"lon":4.368302,"sog":0,"cog":360,"hdg":511,"seen":1796703952,"type":80,"dest":"ANTWERPSE HAVEN - HA","len":110,"beam":11}
+{"mmsi":"269057625","name":null,"lat":51.153018,"lon":4.333108,"sog":0,"cog":360,"hdg":511,"seen":1796703590,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"269057625","name":null,"lat":51.153022,"lon":4.333093,"sog":0,"cog":360,"hdg":511,"seen":1796703260,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"269057643","name":"RPG OSLO","lat":51.26406,"lon":4.35169,"sog":0,"cog":360,"hdg":511,"seen":1796704284,"type":89,"dest":"ANTWERPEN 6E HAVENDO","len":110,"beam":12}
+{"mmsi":"269057643","name":"RPG OSLO","lat":51.264063,"lon":4.351687,"sog":0,"cog":360,"hdg":511,"seen":1796703387,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"269057750","name":"SPIRIT OF THE RHINE","lat":51.219827,"lon":4.394765,"sog":0,"cog":21.2,"hdg":24,"seen":1796703798,"type":69,"dest":"ANTWERPEN","len":135,"beam":12}
+{"mmsi":"269057750","name":"SPIRIT OF THE RHINE","lat":51.219828,"lon":4.394757,"sog":0,"cog":21.2,"hdg":24,"seen":1796703257,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"304087000","name":"ANTWERP","lat":51.25833,"lon":4.396282,"sog":0,"cog":360,"hdg":332,"seen":1796703687,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"304521000","name":"EIDER","lat":51.25972,"lon":4.41317,"sog":0,"cog":314.6,"hdg":271,"seen":1796703849,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"304521000","name":"EIDER","lat":51.259722,"lon":4.413123,"sog":0,"cog":314.6,"hdg":270,"seen":1796703665,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"304581000","name":"LEMLAND","lat":51.255777,"lon":4.35368,"sog":0,"cog":0,"hdg":511,"seen":1796703958,"type":79,"dest":"BEANR","len":130,"beam":17}
+{"mmsi":"304581000","name":"LEMLAND","lat":51.25585,"lon":4.353602,"sog":0,"cog":0,"hdg":511,"seen":1796703601,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"304631000","name":"NICOLA L","lat":51.281912,"lon":4.376862,"sog":0,"cog":287.5,"hdg":271,"seen":1796703942,"type":79,"dest":"BEANR","len":90,"beam":14}
+{"mmsi":"304631000","name":"NICOLA L","lat":51.281913,"lon":4.37686,"sog":0,"cog":295.6,"hdg":271,"seen":1796703581,"type":79,"dest":"BEANR","len":90,"beam":14}
+{"mmsi":"304631000","name":"NICOLA L","lat":51.281917,"lon":4.376857,"sog":0,"cog":281.8,"hdg":271,"seen":1796703403,"type":79,"dest":"BEANR","len":90,"beam":14}
+{"mmsi":"304642000","name":"MIRIAM BORCHARD","lat":51.279072,"lon":4.352805,"sog":0,"cog":146.6,"hdg":90,"seen":1796703898,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"304642000","name":"MIRIAM BORCHARD","lat":51.279082,"lon":4.352802,"sog":0,"cog":127.7,"hdg":90,"seen":1796703348,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"304642000","name":"MIRIAM BORCHARD","lat":51.279098,"lon":4.35281,"sog":0,"cog":47.2,"hdg":90,"seen":1796703474,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"305690000","name":"BBC LONDON","lat":51.258937,"lon":4.369717,"sog":0,"cog":302.8,"hdg":91,"seen":1796704069,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"305690000","name":"BBC LONDON","lat":51.258953,"lon":4.369778,"sog":0,"cog":302.8,"hdg":91,"seen":1796703341,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"311000648","name":"KAREWOOD STAR","lat":51.281898,"lon":4.371178,"sog":0,"cog":268.1,"hdg":270,"seen":1796703708,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"311296000","name":"DOLE EUROPA","lat":51.261572,"lon":4.364095,"sog":0,"cog":37.8,"hdg":270,"seen":1796704034,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"311296000","name":"DOLE EUROPA","lat":51.261592,"lon":4.364118,"sog":0,"cog":37.8,"hdg":270,"seen":1796703674,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"319605000","name":"STOLT PERSEVERANCE","lat":51.281927,"lon":4.250755,"sog":4.5,"cog":31.5,"hdg":29,"seen":1796703606,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"319605000","name":"STOLT PERSEVERANCE","lat":51.289432,"lon":4.258362,"sog":7.5,"cog":32.6,"hdg":32,"seen":1796703906,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"319605000","name":"STOLT PERSEVERANCE","lat":51.303805,"lon":4.272203,"sog":8.2,"cog":14.6,"hdg":6,"seen":1796704347,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"352003782","name":"OCEAN EXPLORER","lat":51.270432,"lon":4.364233,"sog":0,"cog":41.1,"hdg":308,"seen":1796703345,"type":70,"dest":"BEANR","len":199,"beam":38}
+{"mmsi":"372400000","name":"MSC MARIA SAVERIA","lat":51.291387,"lon":4.257403,"sog":0,"cog":294.4,"hdg":32,"seen":1796703585,"type":71,"dest":"BEANR","len":366,"beam":48}
+{"mmsi":"477832400","name":"OOCL CHONGQING","lat":51.292735,"lon":4.264918,"sog":0.1,"cog":302.2,"hdg":34,"seen":1796703201,"type":74,"dest":"BE ANR","len":366,"beam":48}
+{"mmsi":"477832400","name":"OOCL CHONGQING","lat":51.292742,"lon":4.264827,"sog":0.2,"cog":319.5,"hdg":34,"seen":1796703561,"type":74,"dest":"BE ANR","len":366,"beam":48}
+{"mmsi":"538003667","name":"EASTERLY BIRDIE","lat":51.25565,"lon":4.374567,"sog":0.1,"cog":322,"hdg":270,"seen":1796703512,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"538005552","name":"ASKHOLMEN","lat":51.271752,"lon":4.355577,"sog":0,"cog":226.3,"hdg":126,"seen":1796703456,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"538008470","name":"CHEM BARIUM","lat":51.255658,"lon":4.361892,"sog":0,"cog":333.7,"hdg":91,"seen":1796703129,"type":80,"dest":"BEANR","len":146,"beam":24}
+{"mmsi":"538008470","name":"CHEM BARIUM","lat":51.255668,"lon":4.36184,"sog":0,"cog":333.7,"hdg":91,"seen":1796703668,"type":80,"dest":"BEANR","len":146,"beam":24}
+{"mmsi":"563101700","name":"CRYSTAL VALERIAN","lat":51.248643,"lon":4.364613,"sog":0.1,"cog":310.2,"hdg":271,"seen":1796703379,"type":80,"dest":"BEANR","len":99,"beam":17}
+{"mmsi":"563101700","name":"CRYSTAL VALERIAN","lat":51.24865,"lon":4.364613,"sog":0.1,"cog":326.5,"hdg":271,"seen":1796704352,"type":80,"dest":"BEANR","len":99,"beam":17}
+{"mmsi":"563171700","name":"EXHIBITIONIST","lat":51.246087,"lon":4.33393,"sog":0,"cog":158.1,"hdg":135,"seen":1796703229,"type":80,"dest":"BEANR","len":160,"beam":26}
+{"mmsi":"565592000","name":"MARCELLUS LADY","lat":51.261755,"lon":4.254215,"sog":0,"cog":359,"hdg":27,"seen":1796703518,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"566041000","name":"CS STANDARD","lat":51.252293,"lon":4.357243,"sog":0,"cog":360,"hdg":238,"seen":1796703219,"type":70,"dest":"BEANR","len":162,"beam":26}
+{"mmsi":"636016305","name":"MSC ALINA","lat":51.284557,"lon":4.256243,"sog":0,"cog":183.9,"hdg":33,"seen":1796704034,"type":null,"dest":null,"len":null,"beam":null}
+{"mmsi":"636016363","name":"CHEM NEW ORLEANS","lat":51.247783,"lon":4.355863,"sog":0,"cog":340.7,"hdg":270,"seen":1796703246,"type":82,"dest":"BE ANR","len":145,"beam":24}
+{"mmsi":"636016363","name":"CHEM NEW ORLEANS","lat":51.247823,"lon":4.355897,"sog":0,"cog":332.5,"hdg":270,"seen":1796703606,"type":82,"dest":"BE ANR","len":145,"beam":24}
+{"mmsi":"636021768","name":"MSC FATMA","lat":51.286725,"lon":4.252548,"sog":0,"cog":181.1,"hdg":33,"seen":1796704377,"type":71,"dest":"PLGDN","len":366,"beam":51}
+{"mmsi":"636024193","name":"MSC TEMA VIII","lat":51.294308,"lon":4.25992,"sog":0,"cog":290.5,"hdg":32,"seen":1796704332,"type":91,"dest":"RULED","len":272,"beam":43}
+{"mmsi":"636024193","name":"MSC TEMA VIII","lat":51.294315,"lon":4.259895,"sog":0,"cog":290.5,"hdg":32,"seen":1796703614,"type":null,"dest":null,"len":null,"beam":null}
